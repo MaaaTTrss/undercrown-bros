@@ -29,6 +29,17 @@
     return n;
   }
   const $ = (id) => document.getElementById(id);
+  const SVGNS = 'http://www.w3.org/2000/svg';
+  function icon(id, cls) {
+    const svg = document.createElementNS(SVGNS, 'svg');
+    svg.setAttribute('class', 'ico ' + (cls || ''));
+    svg.setAttribute('aria-hidden', 'true');
+    const use = document.createElementNS(SVGNS, 'use');
+    use.setAttribute('href', '#' + id);
+    svg.append(use);
+    return svg;
+  }
+  const short = new Intl.DateTimeFormat('de-DE', { day: '2-digit', month: '2-digit' });
 
   function matches(m) {
     return !query || m.name.toLowerCase().includes(query) || m.tag.toLowerCase().includes(query);
@@ -61,10 +72,13 @@
     const max = Math.max(1, ...cur.ranking.map((c) => c.fame));
     $('race-list').replaceChildren(...cur.ranking.map((c, i) => {
       const us = c.tag === state.clan.tag;
+      // Boats sit on a river lane, the leader right before the finish flag.
+      const pos = 4 + (c.fame / max) * 84;
+      const boat = el('span', { class: 'lane-boat', style: `left:${pos.toFixed(1)}%` }, icon(us ? 'i-boat' : 'i-boat-blue'));
       return el('li', { class: 'race-row' + (us ? ' us' : '') },
         el('span', { class: 'medal m' + (i + 1) }, i + 1),
         el('span', { class: 'race-name' }, c.name),
-        el('span', { class: 'race-bar' }, el('i', { style: `width:${(c.fame / max * 100).toFixed(1)}%` })),
+        el('span', { class: 'lane' }, boat, el('span', { class: 'lane-finish' }, icon('i-finish'))),
         el('span', { class: 'race-pts' }, nf.format(c.fame)));
     }));
   }
@@ -78,13 +92,47 @@
     const decksToday = s.members.reduce((a, m) => a + (m.current.decksUsedToday || 0), 0);
     const reached = s.members.filter((m) => m.current.fame >= min).length;
     const items = [
-      ['Ziel pro Woche', nf.format(min), 'Punkte', 'gold'],
-      training ? ['Decks heute', '–', 'Trainingstage', ''] : ['Decks heute', `${decksToday}/${s.members.length * 4}`, 'im ganzen Clan', ''],
-      ['Ziel geschafft', `${reached}/${s.members.length}`, 'diese Woche', 'green'],
-      ['Mahnungen', counts.warned + counts.out, counts.out ? `${counts.out} davon raus` : 'aktiv', counts.warned + counts.out ? 'amber' : ''],
+      ['i-crown', 'Ziel pro Woche', nf.format(min), 'Punkte pro Spieler', 'gold'],
+      ['i-cards', 'Decks heute', training ? '–' : `${decksToday}/${s.members.length * 4}`, training ? 'Trainingstage' : 'im ganzen Clan', ''],
+      ['i-shield', 'Ziel geschafft', `${reached}/${s.members.length}`, 'diese Woche', 'green'],
+      ['i-scroll', 'Mahnungen', counts.warned + counts.out, counts.out ? `${counts.out} davon raus` : 'aktiv', counts.warned + counts.out ? 'amber' : ''],
     ];
-    $('stats').replaceChildren(...items.map(([l, v, sub, cls]) =>
-      el('div', { class: 'stat frame' }, el('div', { class: 'label' }, l), el('div', { class: 'value ' + cls }, v), el('div', { class: 'stat-sub' }, sub))));
+    $('stats').replaceChildren(...items.map(([ic, l, v, sub, cls]) =>
+      el('div', { class: 'stat frame' }, icon(ic, 'stat-ico'),
+        el('div', { class: 'stat-body' }, el('div', { class: 'label' }, l), el('div', { class: 'value ' + cls }, v), el('div', { class: 'stat-sub' }, sub)))));
+  }
+
+  function sortedByWeek() {
+    return state.members.slice().sort((a, b) => b.current.fame - a.current.fame || b.current.decksUsed - a.current.decksUsed || a.name.localeCompare(b.name));
+  }
+
+  function renderPodium() {
+    const box = $('podium');
+    const top = sortedByWeek().slice(0, 3);
+    if (top.length < 3 || !top[0].current.fame) { box.hidden = true; return; }
+    box.hidden = false;
+    const place = (m, n) => el('div', { class: 'pod p' + n },
+      n === 1 ? icon('i-crown', 'pod-crown') : null,
+      el('div', { class: 'pod-name' }, m.name),
+      el('div', { class: 'pod-fame' }, nf.format(m.current.fame)),
+      el('div', { class: 'pod-sub' }, `${m.current.decksUsed} Decks`),
+      el('div', { class: 'pod-block' }, el('span', {}, n)));
+    box.replaceChildren(
+      el('h2', { class: 'ribbon small' }, el('span', {}, 'Beste der Woche')),
+      el('div', { class: 'pod-row' }, place(top[1], 2), place(top[0], 1), place(top[2], 3)));
+  }
+
+  function renderHistory() {
+    const weeks = state.weeks.slice(-6).reverse();
+    $('history').replaceChildren(...weeks.map((w) => {
+      const colo = w.clanFame > 10000;
+      const tc = w.trophyChange || 0;
+      return el('div', { class: 'hist frame' + (w.rank === 1 ? ' win' : '') },
+        el('div', { class: 'hist-date' }, 'bis ' + short.format(new Date(w.endedAt))),
+        el('span', { class: 'medal big m' + w.rank }, w.rank),
+        el('div', { class: 'hist-place' }, colo ? 'Kolosseum' : 'Platz ' + w.rank),
+        el('div', { class: 'hist-tc ' + (tc >= 0 ? 'up' : 'down') }, icon('i-trophy', 'tiny'), (tc > 0 ? '+' : '') + tc));
+    }));
   }
 
   function pips(used) {
@@ -100,7 +148,7 @@
     if (training) hint = 'Gerade sind Trainingstage. Die Kriegstage starten am Donnerstag.';
     $('week-hint').textContent = hint;
 
-    const list = state.members.slice().sort((a, b) => b.current.fame - a.current.fame || b.current.decksUsed - a.current.decksUsed || a.name.localeCompare(b.name));
+    const list = sortedByWeek();
     const rows = [];
     list.forEach((m, i) => {
       if (!matches(m)) return;
@@ -109,7 +157,7 @@
       const pct = Math.min(100, (m.current.fame / min) * 100);
       const done = m.current.fame >= min;
       rows.push(el('li', { class: 'row ' + (m.status !== 'ok' ? m.status : '') + (done ? ' done' : '') },
-        el('div', { class: 'rank' + (i < 3 ? ' r' + (i + 1) : '') }, i + 1),
+        el('div', { class: 'rank' + (i < 3 ? ' r' + (i + 1) : '') }, el('span', {}, i + 1)),
         el('div', { class: 'who' },
           el('div', { class: 'name' }, el('span', { class: 'nm' }, m.name), el('span', { class: 'role role-' + m.role }, ROLES[m.role] || ''),
             m.status !== 'ok' ? el('span', { class: 'pill ' + m.status }, STATUS[m.status]) : ''),
@@ -126,7 +174,6 @@
   function renderStatus() {
     const weeks = state.weeks.slice(-4);
     const offset = state.weeks.length - weeks.length;
-    const short = new Intl.DateTimeFormat('de-DE', { day: '2-digit', month: '2-digit' });
     const head = el('tr', {}, el('th', {}, 'Spieler'), el('th', {}, 'Status'),
       ...weeks.map((w) => el('th', { class: 'num', title: 'Kriegswoche bis ' + df.format(new Date(w.endedAt)) }, 'bis ' + short.format(new Date(w.endedAt)))),
       el('th', { class: 'num' }, 'Mahn.'));
@@ -163,14 +210,18 @@
 
   function renderRules() {
     const s = state ? state.settings : { minFame: 1500, windowDays: 21 };
+    const wk = Math.round(s.windowDays / 7);
+    const rule = (ic, title, ...text) => el('li', { class: 'rule' }, icon(ic, 'rule-ico'),
+      el('div', {}, el('h3', {}, title), el('p', {}, ...text)));
     $('rules').replaceChildren(
-      el('h2', {}, 'So funktioniert’s'),
-      el('ol', {},
-        el('li', {}, `Jedes Mitglied holt pro Kriegswoche mindestens `, el('strong', {}, nf.format(s.minFame) + ' Punkte'), ' (Ruhm).'),
-        el('li', {}, 'Wer nach Ende der Kriegswoche darunter liegt, bekommt automatisch eine ', el('strong', {}, 'Mahnung'), '.'),
-        el('li', {}, `Kommt innerhalb von ${Math.round(s.windowDays / 7)} Wochen eine zweite Mahnung dazu, ist man `, el('strong', {}, 'raus'), '.'),
-        el('li', {}, `Eine Mahnung verfällt nach ${Math.round(s.windowDays / 7)} Wochen ohne neue Mahnung.`),
-        el('li', {}, 'Keine Ausnahmen. Die Daten kommen direkt aus Clash Royale und werden alle paar Stunden aktualisiert.')));
+      el('h2', { class: 'ribbon small' }, el('span', {}, 'So funktioniert’s')),
+      el('ol', { class: 'rule-list' },
+        rule('i-crown', 'Das Ziel', 'Jedes Mitglied holt pro Kriegswoche mindestens ', el('strong', {}, nf.format(s.minFame) + ' Punkte'), ' (Ruhm). Am sichersten: an jedem Kriegstag alle 4 Decks spielen.'),
+        rule('i-scroll', 'Mahnung', 'Wer nach dem Ende der Kriegswoche (Montag) darunter liegt, bekommt automatisch eine ', el('strong', {}, 'Mahnung'), '. Der laufende Krieg wird erst bewertet, wenn er vorbei ist.'),
+        rule('i-swords', 'Raus', `Kommt innerhalb von ${wk} Wochen eine zweite Mahnung dazu, ist man `, el('strong', {}, 'raus'), '. Keine Ausnahmen.'),
+        rule('i-shield', 'Neustart', `Eine Mahnung verfällt nach ${wk} Wochen ohne neue Mahnung.`)),
+      el('p', { class: 'rules-note' }, 'Die Daten kommen direkt aus Clash Royale und werden alle 3 Stunden aktualisiert.',
+        s.countFrom ? ` Mahnungen zählen für Kriege ab dem ${df.format(new Date(s.countFrom))}.` : ''));
   }
 
   function chatText() {
@@ -201,7 +252,7 @@
   }
 
   function renderAll() {
-    renderHero(); renderRace(); renderStats(); renderWeek(); renderStatus(); renderWarnings(); renderRules();
+    renderHero(); renderRace(); renderStats(); renderPodium(); renderHistory(); renderWeek(); renderStatus(); renderWarnings(); renderRules();
     $('updated').textContent = 'Zuletzt aktualisiert: ' + dtf.format(new Date(state.updatedAt)) + ' Uhr';
   }
 
@@ -225,10 +276,17 @@
     }
   }
 
+  function showTab(name) {
+    const btn = document.querySelector(`.tab[data-tab="${name}"]`);
+    if (!btn) return;
+    document.querySelectorAll('.tab').forEach((x) => x.classList.toggle('active', x === btn));
+    document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === 'panel-' + name));
+  }
   document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => {
-    document.querySelectorAll('.tab').forEach((x) => x.classList.toggle('active', x === b));
-    document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === 'panel-' + b.dataset.tab));
+    showTab(b.dataset.tab);
+    history.replaceState(null, '', b.dataset.tab === 'week' ? location.pathname : '#' + b.dataset.tab);
   }));
+  if (location.hash) showTab(location.hash.slice(1));
   ['search', 'search2'].forEach((id) => $(id).addEventListener('input', (e) => {
     query = e.target.value.trim().toLowerCase();
     $('search').value = $('search2').value = e.target.value;

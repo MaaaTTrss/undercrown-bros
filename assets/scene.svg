@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMax slice">
+  <!-- Original artwork for the UndercrownBros. tracker: a river between two clan towers. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f2366"/>
+      <stop offset=".55" stop-color="#2758c9"/>
+      <stop offset="1" stop-color="#5ea2ff"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#d8ecff" stop-opacity=".75"/>
+      <stop offset=".5" stop-color="#8cc4ff" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#8cc4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f7d6a"/>
+      <stop offset="1" stop-color="#1d5a52"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4cc46a"/>
+      <stop offset="1" stop-color="#2a8a46"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#58b6ff"/>
+      <stop offset="1" stop-color="#1c64d6"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9d2ea"/>
+      <stop offset=".55" stop-color="#a3afd0"/>
+      <stop offset="1" stop-color="#7b88ae"/>
+    </linearGradient>
+    <linearGradient id="roofBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5aa6ff"/>
+      <stop offset=".6" stop-color="#2e6fe0"/>
+      <stop offset="1" stop-color="#1d4fb0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0a0"/>
+      <stop offset="1" stop-color="#e3a400"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b86a2c"/>
+      <stop offset="1" stop-color="#7a3e14"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1433" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0a1433" stop-opacity=".95"/>
+    </linearGradient>
+
+    <!-- Clan flag (black / red / gold) -->
+    <g id="flag">
+      <line x1="0" y1="0" x2="0" y2="62" stroke="#3a2a10" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="0" cy="-2" r="4.5" fill="url(#gold)" stroke="#3b2600" stroke-width="1.5"/>
+      <g class="wave">
+        <path d="M2 4 Q22 -2 42 6 T80 6 L80 18 Q60 10 42 18 T2 16 Z" fill="#111"/>
+        <path d="M2 16 Q22 10 42 18 T80 18 L80 30 Q60 22 42 30 T2 28 Z" fill="#e0262d"/>
+        <path d="M2 28 Q22 22 42 30 T80 30 L80 42 Q60 34 42 42 T2 40 Z" fill="#ffc61a"/>
+        <path d="M2 4 Q22 -2 42 6 T80 6 L80 42 Q60 34 42 42 T2 40 Z" fill="none" stroke="#0a1638" stroke-width="2.5" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <!-- Tower -->
+    <g id="tower">
+      <!-- base -->
+      <path d="M-70 210 L-60 70 L60 70 L70 210 Z" fill="url(#stone)" stroke="#0a1638" stroke-width="5" stroke-linejoin="round"/>
+      <!-- stone lines -->
+      <g stroke="#6c79a0" stroke-width="2.5" stroke-linecap="round" opacity=".7">
+        <path d="M-62 105 H62 M-64 140 H64 M-67 175 H67"/>
+        <path d="M-20 70 V105 M25 105 V140 M-30 140 V175 M15 175 V210 M45 70 V105 M-45 105 V140"/>
+      </g>
+      <!-- door -->
+      <path d="M-22 210 V168 Q0 146 22 168 V210 Z" fill="#3a1f0c" stroke="#0a1638" stroke-width="4"/>
+      <path d="M-22 186 H22 M0 152 V210" stroke="#7a3e14" stroke-width="3"/>
+      <!-- crenellations -->
+      <path d="M-74 70 V44 H-50 V56 H-30 V44 H-10 V56 H10 V44 H30 V56 H50 V44 H74 V70 Z" fill="url(#stone)" stroke="#0a1638" stroke-width="5" stroke-linejoin="round"/>
+      <!-- roof -->
+      <path d="M-58 46 L0 -40 L58 46 Z" fill="url(#roofBlue)" stroke="#0a1638" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M-30 46 L0 -40" stroke="#9cd0ff" stroke-width="4" opacity=".6" stroke-linecap="round"/>
+      <!-- gold trim -->
+      <rect x="-62" y="40" width="124" height="10" rx="4" fill="url(#gold)" stroke="#3b2600" stroke-width="3"/>
+      <!-- window -->
+      <path d="M-11 120 V100 Q0 88 11 100 V120 Z" fill="#ffd54a" stroke="#0a1638" stroke-width="3"/>
+    </g>
+
+    <!-- River boat -->
+    <g id="boat">
+      <path d="M-58 0 H58 L42 26 H-42 Z" fill="url(#wood)" stroke="#0a1638" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-50 10 H50" stroke="#e6a060" stroke-width="3" opacity=".7"/>
+      <line x1="0" y1="0" x2="0" y2="-74" stroke="#3a2a10" stroke-width="5" stroke-linecap="round"/>
+      <path d="M4 -70 Q40 -44 4 -8 Z" fill="#fff6dc" stroke="#0a1638" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M-4 -64 Q-30 -42 -4 -14 Z" fill="#ffc61a" stroke="#0a1638" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M12 -44 l5 -8 l4 6 l4 -6 l4 8 z" fill="url(#gold)" stroke="#3b2600" stroke-width="1.5"/>
+      <path d="M0 -78 l14 4 l-14 4 z" fill="#e0262d" stroke="#0a1638" stroke-width="2"/>
+    </g>
+
+    <g id="cloud">
+      <path d="M0 30 Q0 8 22 10 Q30 -8 52 2 Q70 -6 80 12 Q100 12 98 30 Z" fill="#fff"/>
+    </g>
+
+    <g id="spark"><path d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2 Z" fill="#fff4b8"/></g>
+    <g id="pine">
+      <path d="M0 -46 L20 -6 H8 L24 18 H-24 L-8 -6 H-20 Z" fill="#2e9a4f" stroke="#0e3b22" stroke-width="3.5" stroke-linejoin="round"/>
+      <rect x="-4" y="18" width="8" height="10" fill="#7a3e14" stroke="#0e3b22" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <style>
+    .wave { transform-origin: 0 20px; animation: wave 2.4s ease-in-out infinite; }
+    .wave2 { animation-delay: -1.2s; }
+    @keyframes wave { 0%,100% { transform: skewY(0deg) scaleX(1); } 50% { transform: skewY(4deg) scaleX(.94); } }
+    .bob { animation: bob 3.6s ease-in-out infinite; }
+    @keyframes bob { 0%,100% { transform: translate(600px,286px) rotate(-1.5deg) scale(1.25); } 50% { transform: translate(600px,280px) rotate(1.5deg) scale(1.25); } }
+    .drift { animation: drift 60s linear infinite; }
+    .drift2 { animation: drift 90s linear infinite; }
+    @keyframes drift { from { transform: translateX(-160px); } to { transform: translateX(1300px); } }
+    .ripple { animation: ripple 3s linear infinite; }
+    @keyframes ripple { from { transform: translateX(0); } to { transform: translateX(-120px); } }
+    .tw { animation: tw 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .tw.b { animation-delay: -.9s; } .tw.c { animation-delay: -1.7s; } .tw.d { animation-delay: -2.3s; }
+    @keyframes tw { 0%,100% { opacity: .2; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.15); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <!-- sky -->
+  <rect width="1200" height="360" fill="url(#sky)"/>
+  <circle cx="600" cy="110" r="190" fill="url(#sun)" opacity=".5"/>
+
+  <!-- clouds -->
+  <g opacity=".22">
+    <g class="drift"><use href="#cloud" transform="translate(120 40) scale(1.3)"/></g>
+    <g class="drift2"><use href="#cloud" transform="translate(-300 90) scale(.9)"/></g>
+    <g class="drift" style="animation-delay:-30s"><use href="#cloud" transform="translate(300 20) scale(1)"/></g>
+  </g>
+
+  <!-- sparkles -->
+  <g>
+    <use href="#spark" class="tw" x="420" y="60"/>
+    <use href="#spark" class="tw b" x="780" y="44"/>
+    <use href="#spark" class="tw c" x="980" y="110"/>
+    <use href="#spark" class="tw d" x="200" y="120"/>
+    <use href="#spark" class="tw b" x="690" y="140"/>
+  </g>
+
+  <!-- far hills -->
+  <path d="M0 250 Q120 170 260 220 Q380 160 520 215 Q640 170 760 215 Q900 160 1040 220 Q1120 190 1200 210 V360 H0 Z" fill="url(#hillFar)"/>
+  <!-- near banks -->
+  <path d="M0 262 Q150 228 330 248 Q470 262 600 255 Q760 248 900 252 Q1060 230 1200 258 V360 H0 Z" fill="url(#hillNear)" stroke="#0e3b22" stroke-width="4"/>
+
+  <!-- trees -->
+  <use href="#pine" x="70" y="232"/>
+  <use href="#pine" x="112" y="242"/>
+  <use href="#pine" x="360" y="236"/>
+  <use href="#pine" x="840" y="236"/>
+  <use href="#pine" x="1090" y="240"/>
+  <use href="#pine" x="1132" y="230"/>
+
+  <!-- river -->
+  <path d="M0 290 Q300 272 600 280 Q900 288 1200 272 V360 H0 Z" fill="url(#water)" stroke="#0a2a66" stroke-width="4"/>
+  <g clip-path="none" opacity=".55">
+    <g class="ripple">
+      <path d="M0 304 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#bfe3ff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M20 326 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#9fd2ff" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+    </g>
+  </g>
+
+  <!-- towers with flags -->
+  <g transform="translate(235 112) scale(.8)">
+    <use href="#tower"/>
+    <g transform="translate(0 -104)"><use href="#flag"/></g>
+  </g>
+  <g transform="translate(965 112) scale(.8)">
+    <use href="#tower"/>
+    <g transform="translate(0 -104)"><use href="#flag" class="wave2"/></g>
+  </g>
+
+
+  <!-- bottom fade into page -->
+  <rect y="300" width="1200" height="60" fill="url(#fade)"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 -90 140 124">
+  <!-- Original artwork: the clan's river-race boat. -->
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0a0"/>
+      <stop offset="1" stop-color="#e3a400"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b86a2c"/>
+      <stop offset="1" stop-color="#7a3e14"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .b { transform-origin: 0 20px; animation: bob 3.4s ease-in-out infinite; }
+    @keyframes bob { 0%,100% { transform: rotate(-2.5deg); } 50% { transform: translateY(-4px) rotate(2.5deg); } }
+    @media (prefers-reduced-motion: reduce) { .b { animation: none; } }
+  </style>
+  <g class="b">
+    <!-- River boat -->
+    <g>
+      <path d="M-58 0 H58 L42 26 H-42 Z" fill="url(#wood)" stroke="#0a1638" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-50 10 H50" stroke="#e6a060" stroke-width="3" opacity=".7"/>
+      <line x1="0" y1="0" x2="0" y2="-74" stroke="#3a2a10" stroke-width="5" stroke-linecap="round"/>
+      <path d="M4 -70 Q40 -44 4 -8 Z" fill="#fff6dc" stroke="#0a1638" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M-4 -64 Q-30 -42 -4 -14 Z" fill="#ffc61a" stroke="#0a1638" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M12 -44 l5 -8 l4 6 l4 -6 l4 8 z" fill="url(#gold)" stroke="#3b2600" stroke-width="1.5"/>
+      <path d="M0 -78 l14 4 l-14 4 z" fill="#e0262d" stroke="#0a1638" stroke-width="2"/>
+    </g>
+
+  </g>
+</svg>

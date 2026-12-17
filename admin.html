@@ -13,16 +13,17 @@
 </head>
 <body>
 <div class="flagbar"><span></span><span></span><span></span></div>
-<header class="hero">
-  <img class="crest" src="assets/crest.svg" alt="">
-  <div class="hero-text">
+<header class="hero small">
+  <img class="scene" src="assets/scene.svg" alt="" aria-hidden="true">
+  <div class="hero-inner">
+    <img class="crest" src="assets/crest.svg" alt="">
     <h1>Admin-Bereich</h1>
     <p class="motto">Nur für Anführer und Vizes.</p>
-    <p class="tag"><a href="./" style="color:inherit">← Zurück zur Übersicht</a></p>
+    <div class="hero-chips"><a class="chip" href="./">← Zurück zur Übersicht</a></div>
   </div>
 </header>
 
-<main>
+<main class="admin-main">
   <p id="msg" class="notice" hidden></p>
 
   <section id="login" class="admin-card" hidden>
