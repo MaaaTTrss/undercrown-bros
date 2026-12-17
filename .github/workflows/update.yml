@@ -24,6 +24,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # always the newest state, so data commits from earlier runs never conflict
 
       - uses: actions/setup-node@v4
         with:
@@ -50,8 +52,8 @@ jobs:
           git add data/
           if ! git diff --cached --quiet; then
             git commit -m "Clandaten aktualisiert"
-            git pull --rebase origin main
-            git push
+            git pull --rebase -X theirs origin main || { git rebase --abort; git reset --hard origin/main; echo "::warning::Daten-Commit übersprungen, nächster Lauf holt es nach."; }
+            git push || echo "::warning::Push fehlgeschlagen, nächster Lauf holt es nach." 
           fi
 
       - uses: actions/configure-pages@v5
