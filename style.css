@@ -499,3 +499,4 @@ footer a { color: var(--muted); }
 @media (prefers-reduced-motion: reduce) {
   .can-reveal .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
 }
+.arena .legend .pill { background-color: rgba(8,20,52,.92); }
