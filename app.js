@@ -11,6 +11,7 @@
 
   let state = null;
   let query = '';
+  let filter = 'all';
 
   // Small DOM helper: text is always set with textContent, never as HTML.
   function el(tag, attrs, ...children) {
@@ -33,57 +34,102 @@
     return !query || m.name.toLowerCase().includes(query) || m.tag.toLowerCase().includes(query);
   }
 
+  const DAYS = ['Do', 'Fr', 'Sa', 'So'];
+
+  function renderHero() {
+    const c = state.clan;
+    $('clan-name').textContent = c.name || 'UndercrownBros.';
+    $('clan-tag').textContent = c.tag;
+    const tr = $('clan-trophies');
+    tr.hidden = !c.clanWarTrophies;
+    tr.textContent = '🏆 ' + nf.format(c.clanWarTrophies || 0);
+    const mem = $('clan-members');
+    mem.hidden = false;
+    mem.textContent = '👥 ' + c.members + '/50';
+  }
+
+  function renderRace() {
+    const cur = state.current;
+    const box = $('race');
+    if (!cur || !cur.ranking || !cur.ranking.length) { box.hidden = true; return; }
+    box.hidden = false;
+    const training = cur.periodType === 'training';
+    $('day-badge').textContent = training ? 'Trainingstage' : (cur.periodType === 'colosseum' ? 'Kolosseum · ' : '') + 'Kriegstag ' + cur.warDay + ' von 4';
+    $('day-track').replaceChildren(...DAYS.map((d, i) => el('span', {
+      class: 'day' + (!training && i + 1 < cur.warDay ? ' past' : '') + (!training && i + 1 === cur.warDay ? ' now' : ''),
+    }, d)));
+    const max = Math.max(1, ...cur.ranking.map((c) => c.fame));
+    $('race-list').replaceChildren(...cur.ranking.map((c, i) => {
+      const us = c.tag === state.clan.tag;
+      return el('li', { class: 'race-row' + (us ? ' us' : '') },
+        el('span', { class: 'medal m' + (i + 1) }, i + 1),
+        el('span', { class: 'race-name' }, c.name),
+        el('span', { class: 'race-bar' }, el('i', { style: `width:${(c.fame / max * 100).toFixed(1)}%` })),
+        el('span', { class: 'race-pts' }, nf.format(c.fame)));
+    }));
+  }
+
   function renderStats() {
     const s = state;
+    const min = s.settings.minFame;
     const counts = { ok: 0, warned: 0, out: 0 };
     s.members.forEach((m) => counts[m.status]++);
+    const training = !s.current || s.current.periodType === 'training';
+    const decksToday = s.members.reduce((a, m) => a + (m.current.decksUsedToday || 0), 0);
+    const reached = s.members.filter((m) => m.current.fame >= min).length;
     const items = [
-      ['Mitglieder', `${s.clan.members}/50`],
-      ['Kriegstrophäen', nf.format(s.clan.clanWarTrophies || 0), true],
-      ['Ziel pro Woche', nf.format(s.settings.minFame), true],
-      ['Mit Mahnung', counts.warned],
-      ['Raus', counts.out],
+      ['Ziel pro Woche', nf.format(min), 'Punkte', 'gold'],
+      training ? ['Decks heute', '–', 'Trainingstage', ''] : ['Decks heute', `${decksToday}/${s.members.length * 4}`, 'im ganzen Clan', ''],
+      ['Ziel geschafft', `${reached}/${s.members.length}`, 'diese Woche', 'green'],
+      ['Mahnungen', counts.warned + counts.out, counts.out ? `${counts.out} davon raus` : 'aktiv', counts.warned + counts.out ? 'amber' : ''],
     ];
-    $('stats').replaceChildren(...items.map(([l, v, gold]) =>
-      el('div', { class: 'stat' }, el('div', { class: 'label' }, l), el('div', { class: 'value' + (gold ? ' gold' : '') }, v))));
+    $('stats').replaceChildren(...items.map(([l, v, sub, cls]) =>
+      el('div', { class: 'stat frame' }, el('div', { class: 'label' }, l), el('div', { class: 'value ' + cls }, v), el('div', { class: 'stat-sub' }, sub))));
+  }
+
+  function pips(used) {
+    return el('span', { class: 'pips', title: `heute ${used}/4 Decks` },
+      [0, 1, 2, 3].map((i) => el('i', { class: i < used ? 'on' : '' })));
   }
 
   function renderWeek() {
     const min = state.settings.minFame;
     const cur = state.current;
-    let hint = 'Punkte (Ruhm) der laufenden Kriegswoche. Ziel: ' + nf.format(min) + ' Punkte.';
-    if (cur && cur.periodType === 'training') hint = 'Gerade sind Trainingstage. Die Kriegstage starten am Donnerstag.';
-    if (cur && cur.ranking && cur.ranking.length) {
-      const pos = cur.ranking.findIndex((c) => c.tag === state.clan.tag) + 1;
-      if (pos > 0) hint += ` Clan-Platz im Rennen: ${pos} von ${cur.ranking.length}.`;
-    }
+    const training = !cur || cur.periodType === 'training';
+    let hint = `Punkte der laufenden Kriegswoche. Ziel: ${nf.format(min)} Punkte. Bewertet wird erst, wenn der Krieg vorbei ist.`;
+    if (training) hint = 'Gerade sind Trainingstage. Die Kriegstage starten am Donnerstag.';
     $('week-hint').textContent = hint;
 
-    const list = state.members.slice().sort((a, b) => b.current.fame - a.current.fame || b.current.decksUsed - a.current.decksUsed);
+    const list = state.members.slice().sort((a, b) => b.current.fame - a.current.fame || b.current.decksUsed - a.current.decksUsed || a.name.localeCompare(b.name));
     const rows = [];
     list.forEach((m, i) => {
       if (!matches(m)) return;
+      if (filter === 'open' && (training || m.current.decksUsedToday >= 4)) return;
+      if (filter === 'below' && m.current.fame >= min) return;
       const pct = Math.min(100, (m.current.fame / min) * 100);
       const done = m.current.fame >= min;
-      rows.push(el('li', { class: 'row ' + (m.status !== 'ok' ? m.status : '') },
+      rows.push(el('li', { class: 'row ' + (m.status !== 'ok' ? m.status : '') + (done ? ' done' : '') },
         el('div', { class: 'rank' + (i < 3 ? ' r' + (i + 1) : '') }, i + 1),
         el('div', { class: 'who' },
-          el('div', { class: 'name' }, m.name, el('span', { class: 'role' }, ROLES[m.role] || '')),
+          el('div', { class: 'name' }, el('span', { class: 'nm' }, m.name), el('span', { class: 'role role-' + m.role }, ROLES[m.role] || ''),
+            m.status !== 'ok' ? el('span', { class: 'pill ' + m.status }, STATUS[m.status]) : ''),
           el('div', { class: 'bar' + (done ? ' done' : '') }, el('i', { style: `width:${pct.toFixed(1)}%` })),
-          el('div', { class: 'sub' }, `${m.current.decksUsed}/${DECKS_PER_WEEK} Decks · heute ${m.current.decksUsedToday}/4`,
-            m.status !== 'ok' ? ' · ' : '', m.status !== 'ok' ? el('span', { class: 'pill ' + m.status }, STATUS[m.status]) : '')),
-        el('div', { class: 'fame' }, nf.format(m.current.fame), el('small', {}, done ? '✓ Ziel erreicht' : `noch ${nf.format(min - m.current.fame)}`))
+          el('div', { class: 'sub' },
+            training ? '' : pips(m.current.decksUsedToday || 0),
+            el('span', {}, `${m.current.decksUsed}/${DECKS_PER_WEEK} Decks diese Woche`))),
+        el('div', { class: 'fame' }, nf.format(m.current.fame), el('small', {}, done ? '✓ geschafft' : `noch ${nf.format(min - m.current.fame)}`))
       ));
     });
-    $('week-board').replaceChildren(...(rows.length ? rows : [el('li', { class: 'empty' }, 'Keine Spieler gefunden.')]));
+    $('week-board').replaceChildren(...(rows.length ? rows : [el('li', { class: 'empty' }, filter === 'open' ? 'Alle haben heute schon gespielt. 💪' : 'Keine Spieler gefunden.')]));
   }
 
   function renderStatus() {
     const weeks = state.weeks.slice(-4);
     const offset = state.weeks.length - weeks.length;
+    const short = new Intl.DateTimeFormat('de-DE', { day: '2-digit', month: '2-digit' });
     const head = el('tr', {}, el('th', {}, 'Spieler'), el('th', {}, 'Status'),
-      ...weeks.map((w) => el('th', { title: 'Woche bis ' + df.format(new Date(w.endedAt)) }, 'KW bis ' + df.format(new Date(w.endedAt)).slice(0, 5))),
-      el('th', {}, 'Mahnungen'));
+      ...weeks.map((w) => el('th', { class: 'num', title: 'Kriegswoche bis ' + df.format(new Date(w.endedAt)) }, 'bis ' + short.format(new Date(w.endedAt)))),
+      el('th', { class: 'num' }, 'Mahn.'));
     const list = state.members.slice().sort((a, b) =>
       STATUS_ORDER[a.status] - STATUS_ORDER[b.status] || b.warnings.length - a.warnings.length || a.name.localeCompare(b.name));
     const rows = list.filter(matches).map((m) => {
@@ -93,9 +139,9 @@
         return el('td', { class: 'num ' + (x.ok ? 'cell-ok' : 'cell-bad'), title: `${x.decksUsed} Decks` }, nf.format(x.fame));
       });
       let st = STATUS[m.status];
-      if (m.status === 'warned' && m.warnedUntil) st += ' bis ' + df.format(new Date(m.warnedUntil));
+      if (m.status === 'warned' && m.warnedUntil) st += ' bis ' + short.format(new Date(m.warnedUntil));
       return el('tr', { class: m.status },
-        el('td', {}, el('strong', {}, m.name), el('span', { class: 'role' }, ROLES[m.role] || '')),
+        el('td', {}, el('strong', {}, m.name), el('span', { class: 'role role-' + m.role }, ROLES[m.role] || '')),
         el('td', {}, el('span', { class: 'pill ' + m.status }, st)),
         ...cells,
         el('td', { class: 'num' }, m.warnings.length));
@@ -105,14 +151,14 @@
 
   function renderWarnings() {
     const byTag = new Map(state.members.map((m) => [m.tag, m]));
-    const items = state.warnings.filter((w) => matches({ name: w.name, tag: w.tag })).map((w) => {
+    const items = state.warnings.map((w) => {
       const m = byTag.get(w.tag);
       const detail = w.manual ? (w.note || 'Von Hand vergeben') : `${nf.format(w.fame)} / ${nf.format(w.threshold)} Punkte · ${w.decksUsed}/${DECKS_PER_WEEK} Decks`;
-      return el('li', {},
-        el('div', {}, el('strong', {}, '⚠️ ', w.name), el('div', { class: 'date' }, 'Kriegswoche bis ' + df.format(new Date(w.date)) + ' · ' + detail)),
+      return el('li', { class: 'frame' },
+        el('div', {}, el('strong', {}, (m && m.status === 'out' ? '❌ ' : '⚠️ '), w.name), el('div', { class: 'date' }, 'Kriegswoche bis ' + df.format(new Date(w.date)) + ' · ' + detail)),
         m ? el('span', { class: 'pill ' + m.status }, STATUS[m.status]) : '');
     });
-    $('warnlog').replaceChildren(...(items.length ? items : [el('li', { class: 'empty' }, 'Keine Mahnungen. Stark, Brüder! 💪')]));
+    $('warnlog').replaceChildren(...(items.length ? items : [el('li', { class: 'empty frame' }, 'Keine Mahnungen. Stark, Brüder! 💪')]));
   }
 
   function renderRules() {
@@ -155,7 +201,7 @@
   }
 
   function renderAll() {
-    renderStats(); renderWeek(); renderStatus(); renderWarnings(); renderRules();
+    renderHero(); renderRace(); renderStats(); renderWeek(); renderStatus(); renderWarnings(); renderRules();
     $('updated').textContent = 'Zuletzt aktualisiert: ' + dtf.format(new Date(state.updatedAt)) + ' Uhr';
   }
 
@@ -183,10 +229,16 @@
     document.querySelectorAll('.tab').forEach((x) => x.classList.toggle('active', x === b));
     document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === 'panel-' + b.dataset.tab));
   }));
-  $('search').addEventListener('input', (e) => {
+  ['search', 'search2'].forEach((id) => $(id).addEventListener('input', (e) => {
     query = e.target.value.trim().toLowerCase();
-    if (state) { renderWeek(); renderStatus(); renderWarnings(); }
-  });
+    $('search').value = $('search2').value = e.target.value;
+    if (state) { renderWeek(); renderStatus(); }
+  }));
+  document.querySelectorAll('.seg-btn').forEach((b) => b.addEventListener('click', () => {
+    filter = b.dataset.filter;
+    document.querySelectorAll('.seg-btn').forEach((x) => x.classList.toggle('active', x === b));
+    if (state) renderWeek();
+  }));
   $('copy-chat').addEventListener('click', copyChat);
 
   load();

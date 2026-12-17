@@ -152,6 +152,8 @@ export function buildState({ clan, members, current, history, settings, now = Da
     },
     current: current ? {
       state: current.state, periodType: current.periodType, periodIndex: current.periodIndex,
+      // Monday=0 … Sunday=6 within the war week; war days are Thu–Sun (1–4).
+      warDay: current.periodType === 'training' ? 0 : Math.max(1, Math.min(4, (current.periodIndex % 7) - 2)),
       // On war days the race standing is in periodPoints; fame stays 0 until the boat moves.
       fame: current.clan ? raceScore(current.clan) : 0,
       ranking: (current.clans || []).map((c) => ({ tag: c.tag, name: c.name, fame: raceScore(c) })).sort((a, b) => b.fame - a.fame),

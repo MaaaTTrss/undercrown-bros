@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UndercrownBros. · Clankrieg-Tracker</title>
 <meta name="description" content="Kriegspunkte, Mahnungen und Status aller Mitglieder der UndercrownBros.">
+<meta name="theme-color" content="#0b1638">
 <link rel="icon" href="assets/crest.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,11 +20,26 @@
   <div class="hero-text">
     <h1 id="clan-name">UndercrownBros.</h1>
     <p class="motto">Kein normaler Clan, sondern eine Bruderschaft.</p>
-    <p class="tag" id="clan-tag">#C2C2V8C</p>
+    <div class="hero-chips">
+      <span class="chip" id="clan-tag">#C2C2V8C</span>
+      <span class="chip gold" id="clan-trophies" hidden></span>
+      <span class="chip" id="clan-members" hidden></span>
+    </div>
   </div>
 </header>
 
-<section class="stats" id="stats"></section>
+<section class="wrap">
+  <div class="race frame" id="race" hidden>
+    <div class="race-head">
+      <h2>Flussrennen</h2>
+      <span class="daybadge" id="day-badge"></span>
+    </div>
+    <div class="daytrack" id="day-track"></div>
+    <ol class="race-list" id="race-list"></ol>
+  </div>
+
+  <div class="stats" id="stats"></div>
+</section>
 
 <nav class="tabs" role="tablist">
   <button class="tab active" data-tab="week" role="tab">Diese Woche</button>
@@ -33,32 +49,43 @@
 </nav>
 
 <main>
-  <div class="toolbar">
-    <input id="search" type="search" placeholder="Spieler suchen …" autocomplete="off">
-    <button id="copy-chat" class="btn gold" type="button">📋 Chat-Nachricht kopieren</button>
-  </div>
   <p id="notice" class="notice" hidden></p>
 
   <section class="panel active" id="panel-week">
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Spieler suchen …" autocomplete="off">
+      <div class="seg" role="group" aria-label="Filter">
+        <button class="seg-btn active" data-filter="all" type="button">Alle</button>
+        <button class="seg-btn" data-filter="open" type="button">Heute offen</button>
+        <button class="seg-btn" data-filter="below" type="button">Unter Ziel</button>
+      </div>
+    </div>
     <p class="hint" id="week-hint"></p>
     <ol class="board" id="week-board"></ol>
   </section>
 
   <section class="panel" id="panel-status">
+    <div class="toolbar">
+      <input id="search2" type="search" placeholder="Spieler suchen …" autocomplete="off">
+    </div>
     <div class="legend">
       <span class="pill ok">Sicher</span>
       <span class="pill warned">1 Mahnung</span>
       <span class="pill out">Raus</span>
+      <span class="legend-note">Zahlen = Punkte pro Kriegswoche (grün = Ziel geschafft)</span>
     </div>
-    <div class="table-wrap"><table class="status-table" id="status-table"></table></div>
+    <div class="table-wrap frame"><table class="status-table" id="status-table"></table></div>
   </section>
 
   <section class="panel" id="panel-warnings">
+    <div class="toolbar">
+      <button id="copy-chat" class="btn gold" type="button">📋 Nachricht für den Clan-Chat kopieren</button>
+    </div>
     <ul class="warnlog" id="warnlog"></ul>
   </section>
 
   <section class="panel" id="panel-rules">
-    <div class="rules" id="rules"></div>
+    <div class="rules frame" id="rules"></div>
   </section>
 </main>
 
