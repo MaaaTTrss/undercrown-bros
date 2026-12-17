@@ -102,6 +102,18 @@
         el('div', { class: 'stat-body' }, el('div', { class: 'label' }, l), el('div', { class: 'value ' + cls }, v), el('div', { class: 'stat-sub' }, sub)))));
   }
 
+  // Rows slide in as they scroll into view.
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -30px 0px' }) : null;
+  if (io) document.documentElement.classList.add('can-reveal');
+  function observeReveal() {
+    if (!io) return;
+    document.querySelectorAll('.reveal:not(.in)').forEach((n) => io.observe(n));
+  }
+  // Safety net: if the observer never fires (old browser, screenshot tools), just show everything.
+  setTimeout(() => { if (!document.querySelector('.reveal.in')) document.querySelectorAll('.reveal').forEach((n) => n.classList.add('in')); }, 1500);
+
   function sortedByWeek() {
     return state.members.slice().sort((a, b) => b.current.fame - a.current.fame || b.current.decksUsed - a.current.decksUsed || a.name.localeCompare(b.name));
   }
@@ -127,7 +139,7 @@
     $('history').replaceChildren(...weeks.map((w) => {
       const colo = w.clanFame > 10000;
       const tc = w.trophyChange || 0;
-      return el('div', { class: 'hist frame' + (w.rank === 1 ? ' win' : '') },
+      return el('div', { class: 'hist frame reveal' + (w.rank === 1 ? ' win' : '') },
         el('div', { class: 'hist-date' }, 'bis ' + short.format(new Date(w.endedAt))),
         el('span', { class: 'medal big m' + w.rank }, w.rank),
         el('div', { class: 'hist-place' }, colo ? 'Kolosseum' : 'Platz ' + w.rank),
@@ -144,22 +156,41 @@
     const min = state.settings.minFame;
     const cur = state.current;
     const training = !cur || cur.periodType === 'training';
-    let hint = `Punkte der laufenden Kriegswoche. Ziel: ${nf.format(min)} Punkte. Bewertet wird erst, wenn der Krieg vorbei ist.`;
+    let hint = `Punkte der laufenden Kriegswoche. Bewertet wird erst, wenn der Krieg vorbei ist. Die Kästchen zeigen die Decks von heute.`;
     if (training) hint = 'Gerade sind Trainingstage. Die Kriegstage starten am Donnerstag.';
     $('week-hint').textContent = hint;
 
     const list = sortedByWeek();
     const rows = [];
+    // Split the list into groups. "On course" = enough points for the war days so far (goal ÷ 4 per day).
+    const expected = training ? 0 : Math.round(min * cur.warDay / 4);
+    const groupOf = (m) => (m.current.fame >= min ? 'done' : training ? 'all' : m.current.fame >= expected ? 'course' : 'behind');
+    const GROUPS = {
+      done: ['Ziel geschafft', 'i-shield', 'Diese Woche sicher.'],
+      course: ['Auf Kurs', 'i-boat', `Mindestens ${nf.format(expected)} Punkte nach Kriegstag ${training ? 0 : cur.warDay}.`],
+      behind: ['Muss aufholen', 'i-scroll', `Unter ${nf.format(expected)} Punkten nach Kriegstag ${training ? 0 : cur.warDay}.`],
+    };
+    const counts = {};
+    list.forEach((m) => { if (matches(m)) { const g = groupOf(m); counts[g] = (counts[g] || 0) + 1; } });
+    let lastGroup = null;
     list.forEach((m, i) => {
       if (!matches(m)) return;
       if (filter === 'open' && (training || m.current.decksUsedToday >= 4)) return;
       if (filter === 'below' && m.current.fame >= min) return;
+      const g = groupOf(m);
+      if (g !== lastGroup && GROUPS[g]) {
+        const [title, ic, sub] = GROUPS[g];
+        rows.push(el('li', { class: 'group g-' + g }, icon(ic, 'group-ico'),
+          el('span', { class: 'group-title' }, title), el('span', { class: 'group-count' }, counts[g]),
+          el('span', { class: 'group-sub' }, sub)));
+      }
+      lastGroup = g;
       const pct = Math.min(100, (m.current.fame / min) * 100);
       const done = m.current.fame >= min;
-      rows.push(el('li', { class: 'row ' + (m.status !== 'ok' ? m.status : '') + (done ? ' done' : '') },
+      rows.push(el('li', { class: 'row reveal ' + (m.status !== 'ok' ? m.status : '') + (done ? ' done' : '') + (g === 'behind' ? ' behind' : '') + (i < 3 && m.current.fame ? ' top' + (i + 1) : '') },
         el('div', { class: 'rank' + (i < 3 ? ' r' + (i + 1) : '') }, el('span', {}, i + 1)),
         el('div', { class: 'who' },
-          el('div', { class: 'name' }, el('span', { class: 'nm' }, m.name), el('span', { class: 'role role-' + m.role }, ROLES[m.role] || ''),
+          el('div', { class: 'name' }, i === 0 && m.current.fame ? icon('i-crown', 'row-crown') : null, el('span', { class: 'nm' }, m.name), el('span', { class: 'role role-' + m.role }, ROLES[m.role] || ''),
             m.status !== 'ok' ? el('span', { class: 'pill ' + m.status }, STATUS[m.status]) : ''),
           el('div', { class: 'bar' + (done ? ' done' : '') }, el('i', { style: `width:${pct.toFixed(1)}%` })),
           el('div', { class: 'sub' },
@@ -168,7 +199,8 @@
         el('div', { class: 'fame' }, nf.format(m.current.fame), el('small', {}, done ? '✓ geschafft' : `noch ${nf.format(min - m.current.fame)}`))
       ));
     });
-    $('week-board').replaceChildren(...(rows.length ? rows : [el('li', { class: 'empty' }, filter === 'open' ? 'Alle haben heute schon gespielt. 💪' : 'Keine Spieler gefunden.')]));
+    $('week-board').replaceChildren(...(rows.length ? rows : [el('li', { class: 'empty frame' }, filter === 'open' ? 'Alle haben heute schon gespielt. 💪' : 'Keine Spieler gefunden.')]));
+    observeReveal();
   }
 
   function renderStatus() {
@@ -253,6 +285,7 @@
 
   function renderAll() {
     renderHero(); renderRace(); renderStats(); renderPodium(); renderHistory(); renderWeek(); renderStatus(); renderWarnings(); renderRules();
+    observeReveal();
     $('updated').textContent = 'Zuletzt aktualisiert: ' + dtf.format(new Date(state.updatedAt)) + ' Uhr';
   }
 

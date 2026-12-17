@@ -109,6 +109,8 @@
   <div class="stats" id="stats"></div>
 </section>
 
+<div class="arena">
+<div class="wall" aria-hidden="true"></div>
 <nav class="tabs" role="tablist">
   <button class="tab active" data-tab="week" role="tab">Diese Woche</button>
   <button class="tab" data-tab="status" role="tab">Status</button>
@@ -161,10 +163,19 @@
   </section>
 </main>
 
-<footer>
-  <span id="updated">Lade Daten …</span>
-  <a href="admin.html">Admin</a>
+<footer class="foot">
+  <div class="wall flip" aria-hidden="true"></div>
+  <div class="foot-inner">
+    <img class="foot-crest" src="assets/crest.svg" alt="">
+    <div class="foot-text">
+      <strong>UndercrownBros.</strong>
+      <span>Eine Bruderschaft. Wer im Krieg 100 % gibt, geht mit uns nach ganz oben.</span>
+      <span class="foot-meta"><span id="updated">Lade Daten …</span> · Daten: offizielle Clash-Royale-API</span>
+    </div>
+    <a class="btn small" href="admin.html">Admin</a>
+  </div>
 </footer>
+</div>
 <div class="toast" id="toast" hidden></div>
 <script src="app.js"></script>
 </body>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 56" width="160" height="56">
+  <!-- Original artwork: repeating castle-wall tile (crenellated stone). -->
+  <defs>
+    <linearGradient id="st" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c3cce6"/>
+      <stop offset="1" stop-color="#8592b8"/>
+    </linearGradient>
+  </defs>
+  <!-- merlons -->
+  <path d="M0 18 V2 H36 V18 H44 V2 H116 V18 H124 V2 H160 V18 Z" fill="url(#st)"/>
+  <path d="M0 2 H36 V18 H44 V2 H116 V18 H124 V2 H160" fill="none" stroke="#0a1638" stroke-width="3" stroke-linejoin="round"/>
+  <!-- wall body -->
+  <rect x="0" y="18" width="160" height="38" fill="url(#st)"/>
+  <path d="M0 18 H160" stroke="#0a1638" stroke-width="3"/>
+  <g stroke="#5d6a93" stroke-width="2" opacity=".8">
+    <path d="M0 31 H160 M0 44 H160"/>
+    <path d="M20 18 V31 M60 18 V31 M100 18 V31 M140 18 V31"/>
+    <path d="M40 31 V44 M80 31 V44 M120 31 V44 M0 31 V44"/>
+    <path d="M20 44 V56 M60 44 V56 M100 44 V56 M140 44 V56"/>
+    <path d="M18 2 V18 M80 2 V18 M142 2 V18"/>
+  </g>
+  <g fill="#fff" opacity=".18">
+    <rect x="2" y="20" width="16" height="3"/><rect x="62" y="20" width="16" height="3"/><rect x="102" y="33" width="16" height="3"/><rect x="42" y="46" width="16" height="3"/>
+  </g>
+  <rect x="0" y="52" width="160" height="4" fill="#0a1638" opacity=".55"/>
+</svg>
