@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:42:10.156Z",
+  "updatedAt": "2026-12-17T21:13:27.331Z",
   "settings": {
     "minFame": 1500,
     "windowDays": 21,
@@ -9,10 +9,10 @@
     "tag": "#C2C2V8C",
     "name": "UndercrownBros.",
     "description": "Wir sind kein normaler Clan sondern eine Bruderschaft.Wer im CW100% gibt wird Teil davon und geht mit uns den Weg nach ganz oben",
-    "clanScore": 138052,
+    "clanScore": 138064,
     "clanWarTrophies": 3825,
     "requiredTrophies": 10000,
-    "donationsPerWeek": 4998,
+    "donationsPerWeek": 5030,
     "members": 50,
     "location": "Germany"
   },
@@ -21,12 +21,12 @@
     "periodType": "warDay",
     "periodIndex": 10,
     "warDay": 1,
-    "fame": 23700,
+    "fame": 25250,
     "ranking": [
       {
         "tag": "#C2C2V8C",
         "name": "UndercrownBros.",
-        "fame": 23700
+        "fame": 25250
       },
       {
         "tag": "#20JC80UJ",
@@ -36,17 +36,17 @@
       {
         "tag": "#88Y8LLY2",
         "name": "Ultimate Tower",
-        "fame": 13600
+        "fame": 14050
       },
       {
         "tag": "#QUPQYQVG",
         "name": "CLASH BRASIL",
-        "fame": 12600
+        "fame": 13800
       },
       {
         "tag": "#VCJPVL",
         "name": "Ace of Goblins",
-        "fame": 11650
+        "fame": 12550
       }
     ]
   },
@@ -118,13 +118,131 @@
   ],
   "members": [
     {
+      "tag": "#29RPVLURV",
+      "name": "david1602",
+      "role": "member",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2026-12-17T20:56:41.000Z",
+      "donations": 298,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 1900,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 2800,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2850,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2950,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 3000,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2750,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2950,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 3050,
+          "decksUsed": 15,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 900,
+        "decksUsed": 4,
+        "decksUsedToday": 4
+      }
+    },
+    {
+      "tag": "#2RLVVC8R8",
+      "name": "Toby",
+      "role": "elder",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2026-12-17T20:55:02.000Z",
+      "donations": 249,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 2650,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2800,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2000,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 2650,
+          "decksUsed": 15,
+          "ok": true
+        },
+        {
+          "fame": 2400,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2550,
+          "decksUsed": 14,
+          "ok": true
+        },
+        {
+          "fame": 2500,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2450,
+          "decksUsed": 16,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 700,
+        "decksUsed": 4,
+        "decksUsedToday": 4
+      }
+    },
+    {
       "tag": "#9L22J8",
       "name": "100%FAKE",
       "role": "member",
       "trophies": 14000,
       "expLevel": 0,
       "lastSeen": "2026-12-17T20:32:23.000Z",
-      "donations": 446,
+      "donations": 454,
       "status": "ok",
       "warnedUntil": null,
       "warnings": [],
@@ -171,9 +289,9 @@
         }
       ],
       "current": {
-        "fame": 0,
-        "decksUsed": 0,
-        "decksUsedToday": 0
+        "fame": 650,
+        "decksUsed": 4,
+        "decksUsedToday": 4
       }
     },
     {
@@ -1475,65 +1593,6 @@
       }
     },
     {
-      "tag": "#29RPVLURV",
-      "name": "david1602",
-      "role": "member",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2026-12-17T13:43:59.000Z",
-      "donations": 290,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 1900,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 2800,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2850,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2950,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 3000,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2750,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2950,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 3050,
-          "decksUsed": 15,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 0,
-        "decksUsed": 0,
-        "decksUsedToday": 0
-      }
-    },
-    {
       "tag": "#YCP8Y90G9",
       "name": "Amigo",
       "role": "elder",
@@ -1706,65 +1765,6 @@
       ],
       "current": {
         "fame": 600,
-        "decksUsed": 4,
-        "decksUsedToday": 4
-      }
-    },
-    {
-      "tag": "#2RLVVC8R8",
-      "name": "Toby",
-      "role": "elder",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2026-12-17T11:37:39.000Z",
-      "donations": 233,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 2650,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2800,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2000,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 2650,
-          "decksUsed": 15,
-          "ok": true
-        },
-        {
-          "fame": 2400,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2550,
-          "decksUsed": 14,
-          "ok": true
-        },
-        {
-          "fame": 2500,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2450,
-          "decksUsed": 16,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 700,
         "decksUsed": 4,
         "decksUsedToday": 4
       }
@@ -2186,7 +2186,7 @@
       "tag": "#G0YQRYRC2",
       "name": "BongJovi",
       "role": "member",
-      "trophies": 13384,
+      "trophies": 13500,
       "expLevel": 0,
       "lastSeen": "2026-12-17T20:38:40.000Z",
       "donations": 26,
@@ -2306,7 +2306,7 @@
       "role": "member",
       "trophies": 13084,
       "expLevel": 0,
-      "lastSeen": "2026-12-17T08:20:02.000Z",
+      "lastSeen": "2026-12-17T21:11:49.000Z",
       "donations": 106,
       "status": "ok",
       "warnedUntil": null,
