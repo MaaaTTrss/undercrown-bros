@@ -1,0 +1,3178 @@
+{
+  "weeks": {
+    "139-0": {
+      "id": "139-0",
+      "seasonId": 139,
+      "sectionIndex": 0,
+      "endedAt": "2026-12-14T09:40:05.000Z",
+      "rank": 3,
+      "trophyChange": -5,
+      "clanFame": 7340,
+      "threshold": 1500,
+      "participants": [
+        {
+          "tag": "#QQVG99LLU",
+          "name": "MethManfred",
+          "fame": 3000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QG8882JG",
+          "name": "Kronenkrieger",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CR2YJ2VCU",
+          "name": "goonca",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#898U29VL",
+          "name": "_BärenM4tz_",
+          "fame": 2500,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#QVVQLVRUQ",
+          "name": "MrBlaze78",
+          "fame": 1200,
+          "decksUsed": 7
+        },
+        {
+          "tag": "#CJ0JR9CY",
+          "name": "Dybala",
+          "fame": 2900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P8LRP8G9",
+          "name": "P00TH",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2JRLUQ9GJ",
+          "name": "AFFEMITWAFFE",
+          "fame": 1700,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#9L22J8",
+          "name": "100%FAKE",
+          "fame": 1800,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#G0YQRYRC2",
+          "name": "BongJovi",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2RLVVC8R8",
+          "name": "Toby",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#228JRQ98UR",
+          "name": "Kleines Auto",
+          "fame": 2650,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#RJ9Q0Y9Y8",
+          "name": "zDani",
+          "fame": 2700,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#PLU2QVPGC",
+          "name": "Dennis_Blkn",
+          "fame": 1500,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#8J2CP2GU",
+          "name": "KawhiBallGod",
+          "fame": 1300,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#20L8PVGPRU",
+          "name": "Arclight",
+          "fame": 3150,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#LQJGVYQQ0",
+          "name": "Joni",
+          "fame": 2500,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#JR0QR9C9",
+          "name": "keinKäseNach18",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#80RJCR9JL",
+          "name": "Großes Auto",
+          "fame": 2850,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VQ8Q8GRYP",
+          "name": "Tastaturnsohn92",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#YCP8Y90G9",
+          "name": "Amigo",
+          "fame": 2000,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#2YYYV9CRL",
+          "name": "Basti 1",
+          "fame": 1650,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#G9LJ9YQV",
+          "name": "mx-rx",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#G8PV8JGYL",
+          "name": "ukrohunter187",
+          "fame": 3000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#29RPVLURV",
+          "name": "david1602",
+          "fame": 3050,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#2VGL2CVQP",
+          "name": "Viki1",
+          "fame": 3150,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#PLUGRGL9P",
+          "name": "Fexa",
+          "fame": 1500,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#89RPUGQR",
+          "name": "Shakur",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#82098U08G",
+          "name": "Tobibot",
+          "fame": 2800,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#20GG9PLGU",
+          "name": "Dein Vater",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VGYJGPCLR",
+          "name": "Andi",
+          "fame": 1600,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#U8JVYYJL",
+          "name": "moxy",
+          "fame": 3100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2GQ8GLJ8J",
+          "name": "Dani",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#LUU0J9U9U",
+          "name": "KYRIE",
+          "fame": 2400,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#YGLVC0C2",
+          "name": "Senf",
+          "fame": 3300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#R8QYG2PC8",
+          "name": "Samu-Lee Bang",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2YGP0UPLQ",
+          "name": "DerMeister",
+          "fame": 2700,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#C0RGLQR",
+          "name": "zHuababua13x",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#8PUUGV88",
+          "name": "adri",
+          "fame": 1850,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#V0LQ02LPU",
+          "name": "kana",
+          "fame": 2500,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#U2VJQ8URP",
+          "name": "deindad187",
+          "fame": 1600,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#Q2920RYUU",
+          "name": "Maxi",
+          "fame": 0,
+          "decksUsed": 0
+        },
+        {
+          "tag": "#9CV892L8J",
+          "name": "moxy",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#GQLV2L2RR",
+          "name": "Fxbi",
+          "fame": 2550,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20YVLV0",
+          "name": "E555",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2GPC02UCP",
+          "name": "HaltDieFresse12",
+          "fame": 2900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#RQPJ808Y8",
+          "name": "Negon",
+          "fame": 1500,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#P2LY2PRV",
+          "name": "MaaaTT",
+          "fame": 2650,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#UVRUU9R2U",
+          "name": "MDMAaaTT",
+          "fame": 2200,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#CUL0Q2C0P",
+          "name": "Bobr",
+          "fame": 2000,
+          "decksUsed": 12
+        }
+      ]
+    },
+    "138-4": {
+      "id": "138-4",
+      "seasonId": 138,
+      "sectionIndex": 4,
+      "endedAt": "2026-12-07T09:32:04.000Z",
+      "rank": 1,
+      "trophyChange": 100,
+      "clanFame": 115200,
+      "threshold": 1500,
+      "participants": [
+        {
+          "tag": "#22YYRVYPJ",
+          "name": "tec01",
+          "fame": 0,
+          "decksUsed": 0
+        },
+        {
+          "tag": "#8J2CP2GU",
+          "name": "KawhiBallGod",
+          "fame": 800,
+          "decksUsed": 6
+        },
+        {
+          "tag": "#PLUGRGL9P",
+          "name": "Fexa",
+          "fame": 1400,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#RJ9Q0Y9Y8",
+          "name": "zDani",
+          "fame": 1850,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#8PUUGV88",
+          "name": "adri",
+          "fame": 1200,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#Q2920RYUU",
+          "name": "Maxi",
+          "fame": 1200,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#2YGP0UPLQ",
+          "name": "DerMeister",
+          "fame": 1300,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#2JRLUQ9GJ",
+          "name": "AFFEMITWAFFE",
+          "fame": 1300,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#YCP8Y90G9",
+          "name": "Amigo",
+          "fame": 1300,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#RQPJ808Y8",
+          "name": "Negon",
+          "fame": 1300,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#20GG9PLGU",
+          "name": "Dein Vater",
+          "fame": 1500,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#P2LY2PRV",
+          "name": "MaaaTT",
+          "fame": 1600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QVVQLVRUQ",
+          "name": "MrBlaze78",
+          "fame": 1600,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#PLU2QVPGC",
+          "name": "Dennis_Blkn",
+          "fame": 1700,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2RLVVC8R8",
+          "name": "Toby",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20YVLV0",
+          "name": "E555",
+          "fame": 1900,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#89RPUGQR",
+          "name": "Shakur",
+          "fame": 2050,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#G8PV8JGYL",
+          "name": "ukrohunter187",
+          "fame": 2050,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#LUU0J9U9U",
+          "name": "KYRIE",
+          "fame": 2050,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#G0YQRYRC2",
+          "name": "BongJovi",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2YYYV9CRL",
+          "name": "Basti 1",
+          "fame": 2100,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#C0RGLQR",
+          "name": "zHuababua13x",
+          "fame": 2600,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#228JRQ98UR",
+          "name": "Kleines Auto",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2GPC02UCP",
+          "name": "HaltDieFresse12",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CJ0JR9CY",
+          "name": "Dybala",
+          "fame": 2350,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#U8JVYYJL",
+          "name": "moxy",
+          "fame": 2350,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#U2VJQ8URP",
+          "name": "deindad187",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2GQ8GLJ8J",
+          "name": "Dani",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#LQJGVYQQ0",
+          "name": "Joni",
+          "fame": 2400,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#9L22J8",
+          "name": "100%FAKE",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VGYJGPCLR",
+          "name": "Andi",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P8LRP8G9",
+          "name": "P00TH",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VQ8Q8GRYP",
+          "name": "Tastaturnsohn92",
+          "fame": 2500,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#JR0QR9C9",
+          "name": "keinKäseNach18",
+          "fame": 2550,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#YGLVC0C2",
+          "name": "Senf",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#UVRUU9R2U",
+          "name": "MDMAaaTT",
+          "fame": 2700,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QQVG99LLU",
+          "name": "MethManfred",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QG8882JG",
+          "name": "Kronenkrieger",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#80RJCR9JL",
+          "name": "Großes Auto",
+          "fame": 2800,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#G9LJ9YQV",
+          "name": "mx-rx",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2VGL2CVQP",
+          "name": "Viki1",
+          "fame": 2800,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#V0LQ02LPU",
+          "name": "kana",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CR2YJ2VCU",
+          "name": "goonca",
+          "fame": 2850,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#29RPVLURV",
+          "name": "david1602",
+          "fame": 2950,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9CV892L8J",
+          "name": "moxy",
+          "fame": 2950,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#R8QYG2PC8",
+          "name": "Samu-Lee Bang",
+          "fame": 3000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#GQLV2L2RR",
+          "name": "Fxbi",
+          "fame": 3000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#898U29VL",
+          "name": "_BärenM4tz_",
+          "fame": 3100,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#82098U08G",
+          "name": "Tobibot",
+          "fame": 3200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CUL0Q2C0P",
+          "name": "Bobr",
+          "fame": 3200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20L8PVGPRU",
+          "name": "Arclight",
+          "fame": 3500,
+          "decksUsed": 16
+        }
+      ]
+    },
+    "138-3": {
+      "id": "138-3",
+      "seasonId": 138,
+      "sectionIndex": 3,
+      "endedAt": "2026-11-30T09:39:33.000Z",
+      "rank": 1,
+      "trophyChange": 20,
+      "clanFame": 10000,
+      "threshold": 1500,
+      "participants": [
+        {
+          "tag": "#898U29VL",
+          "name": "_BärenM4tz_",
+          "fame": 2200,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#CJ0JR9CY",
+          "name": "Dybala",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#82098U08G",
+          "name": "Tobibot",
+          "fame": 2850,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#R8QYG2PC8",
+          "name": "Samu-Lee Bang",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#80RJCR9JL",
+          "name": "Großes Auto",
+          "fame": 2950,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G0YQRYRC2",
+          "name": "BongJovi",
+          "fame": 1100,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#2YYYV9CRL",
+          "name": "Basti 1",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#9L22J8",
+          "name": "100%FAKE",
+          "fame": 2600,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#89RPUGQR",
+          "name": "Shakur",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G9LJ9YQV",
+          "name": "mx-rx",
+          "fame": 2150,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#2YGP0UPLQ",
+          "name": "DerMeister",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#GQLV2L2RR",
+          "name": "Fxbi",
+          "fame": 2700,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#RJ9Q0Y9Y8",
+          "name": "zDani",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#U8JVYYJL",
+          "name": "moxy",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2JRLUQ9GJ",
+          "name": "AFFEMITWAFFE",
+          "fame": 1150,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#QQVG99LLU",
+          "name": "MethManfred",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#JR0QR9C9",
+          "name": "keinKäseNach18",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#8PUUGV88",
+          "name": "adri",
+          "fame": 2050,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2VGL2CVQP",
+          "name": "Viki1",
+          "fame": 3200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CR2YJ2VCU",
+          "name": "goonca",
+          "fame": 1900,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#U2VJQ8URP",
+          "name": "deindad187",
+          "fame": 1600,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#C0RGLQR",
+          "name": "zHuababua13x",
+          "fame": 1950,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#YGLVC0C2",
+          "name": "Senf",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#PLUGRGL9P",
+          "name": "Fexa",
+          "fame": 1400,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#CUL0Q2C0P",
+          "name": "Bobr",
+          "fame": 2850,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#29RPVLURV",
+          "name": "david1602",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G8PV8JGYL",
+          "name": "ukrohunter187",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#22YYRVYPJ",
+          "name": "tec01",
+          "fame": 0,
+          "decksUsed": 0
+        },
+        {
+          "tag": "#2GQ8GLJ8J",
+          "name": "Dani",
+          "fame": 1200,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#2RLVVC8R8",
+          "name": "Toby",
+          "fame": 2550,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#Q2920RYUU",
+          "name": "Maxi",
+          "fame": 1300,
+          "decksUsed": 7
+        },
+        {
+          "tag": "#P2LY2PRV",
+          "name": "MaaaTT",
+          "fame": 3300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20GG9PLGU",
+          "name": "Dein Vater",
+          "fame": 2150,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2GPC02UCP",
+          "name": "HaltDieFresse12",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9CV892L8J",
+          "name": "moxy",
+          "fame": 3200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#LQJGVYQQ0",
+          "name": "Joni",
+          "fame": 900,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#UVRUU9R2U",
+          "name": "MDMAaaTT",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QG8882JG",
+          "name": "Kronenkrieger",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VGYJGPCLR",
+          "name": "Andi",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20L8PVGPRU",
+          "name": "Arclight",
+          "fame": 3300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P8LRP8G9",
+          "name": "P00TH",
+          "fame": 2100,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#YCP8Y90G9",
+          "name": "Amigo",
+          "fame": 2600,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#QVVQLVRUQ",
+          "name": "MrBlaze78",
+          "fame": 2000,
+          "decksUsed": 10
+        },
+        {
+          "tag": "#LUU0J9U9U",
+          "name": "KYRIE",
+          "fame": 2350,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VQ8Q8GRYP",
+          "name": "Tastaturnsohn92",
+          "fame": 2000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#8J2CP2GU",
+          "name": "KawhiBallGod",
+          "fame": 800,
+          "decksUsed": 6
+        },
+        {
+          "tag": "#RQPJ808Y8",
+          "name": "Negon",
+          "fame": 1800,
+          "decksUsed": 10
+        },
+        {
+          "tag": "#228JRQ98UR",
+          "name": "Kleines Auto",
+          "fame": 2700,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#PLU2QVPGC",
+          "name": "Dennis_Blkn",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#V0LQ02LPU",
+          "name": "kana",
+          "fame": 2200,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#20YVLV0",
+          "name": "E555",
+          "fame": 1600,
+          "decksUsed": 12
+        }
+      ]
+    },
+    "138-2": {
+      "id": "138-2",
+      "seasonId": 138,
+      "sectionIndex": 2,
+      "endedAt": "2026-11-23T09:34:22.000Z",
+      "rank": 1,
+      "trophyChange": 20,
+      "clanFame": 10000,
+      "threshold": 1500,
+      "participants": [
+        {
+          "tag": "#22YYRVYPJ",
+          "name": "tec01",
+          "fame": 0,
+          "decksUsed": 0
+        },
+        {
+          "tag": "#YCP8Y90G9",
+          "name": "Amigo",
+          "fame": 1400,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#PLUGRGL9P",
+          "name": "Fexa",
+          "fame": 800,
+          "decksUsed": 7
+        },
+        {
+          "tag": "#PLU2QVPGC",
+          "name": "Dennis_Blkn",
+          "fame": 1300,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#JR0QR9C9",
+          "name": "keinKäseNach18",
+          "fame": 1300,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#Q2920RYUU",
+          "name": "Maxi",
+          "fame": 1000,
+          "decksUsed": 7
+        },
+        {
+          "tag": "#2GQ8GLJ8J",
+          "name": "Dani",
+          "fame": 2125,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#LQJGVYQQ0",
+          "name": "Joni",
+          "fame": 1650,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#G9LJ9YQV",
+          "name": "mx-rx",
+          "fame": 1800,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#GQLV2L2RR",
+          "name": "Fxbi",
+          "fame": 2000,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#C0RGLQR",
+          "name": "zHuababua13x",
+          "fame": 2650,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#898U29VL",
+          "name": "_BärenM4tz_",
+          "fame": 1950,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#G8PV8JGYL",
+          "name": "ukrohunter187",
+          "fame": 1900,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2GPC02UCP",
+          "name": "HaltDieFresse12",
+          "fame": 2000,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#QVVQLVRUQ",
+          "name": "MrBlaze78",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#VGYJGPCLR",
+          "name": "Andi",
+          "fame": 1950,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#RJ9Q0Y9Y8",
+          "name": "zDani",
+          "fame": 2200,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#8J2CP2GU",
+          "name": "KawhiBallGod",
+          "fame": 2400,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#8PUUGV88",
+          "name": "adri",
+          "fame": 2350,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#P8LRP8G9",
+          "name": "P00TH",
+          "fame": 1900,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#LUU0J9U9U",
+          "name": "KYRIE",
+          "fame": 2250,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#CR2YJ2VCU",
+          "name": "goonca",
+          "fame": 2150,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G0YQRYRC2",
+          "name": "BongJovi",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#UVRUU9R2U",
+          "name": "MDMAaaTT",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VQ8Q8GRYP",
+          "name": "Tastaturnsohn92",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#228JRQ98UR",
+          "name": "Kleines Auto",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9L22J8",
+          "name": "100%FAKE",
+          "fame": 1800,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#U8JVYYJL",
+          "name": "moxy",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CUL0Q2C0P",
+          "name": "Bobr",
+          "fame": 2650,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#R8QYG2PC8",
+          "name": "Samu-Lee Bang",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#U2VJQ8URP",
+          "name": "deindad187",
+          "fame": 2300,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#V0LQ02LPU",
+          "name": "kana",
+          "fame": 2600,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#YGLVC0C2",
+          "name": "Senf",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2RLVVC8R8",
+          "name": "Toby",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20GG9PLGU",
+          "name": "Dein Vater",
+          "fame": 2000,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#20YVLV0",
+          "name": "E555",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2YGP0UPLQ",
+          "name": "DerMeister",
+          "fame": 2150,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#2JRLUQ9GJ",
+          "name": "AFFEMITWAFFE",
+          "fame": 2550,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#82098U08G",
+          "name": "Tobibot",
+          "fame": 2900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#80RJCR9JL",
+          "name": "Großes Auto",
+          "fame": 2900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CJ0JR9CY",
+          "name": "Dybala",
+          "fame": 3100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2YYYV9CRL",
+          "name": "Basti 1",
+          "fame": 2200,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#QG8882JG",
+          "name": "Kronenkrieger",
+          "fame": 2950,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#89RPUGQR",
+          "name": "Shakur",
+          "fame": 2850,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2VGL2CVQP",
+          "name": "Viki1",
+          "fame": 3100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#29RPVLURV",
+          "name": "david1602",
+          "fame": 3000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9CV892L8J",
+          "name": "moxy",
+          "fame": 3200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QQVG99LLU",
+          "name": "MethManfred",
+          "fame": 3150,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#RQPJ808Y8",
+          "name": "Negon",
+          "fame": 2500,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#P2LY2PRV",
+          "name": "MaaaTT",
+          "fame": 3300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20L8PVGPRU",
+          "name": "Arclight",
+          "fame": 3400,
+          "decksUsed": 16
+        }
+      ]
+    },
+    "138-1": {
+      "id": "138-1",
+      "seasonId": 138,
+      "sectionIndex": 1,
+      "endedAt": "2026-11-16T09:34:03.000Z",
+      "rank": 1,
+      "trophyChange": 20,
+      "clanFame": 10000,
+      "threshold": 1500,
+      "participants": [
+        {
+          "tag": "#22YYRVYPJ",
+          "name": "tec01",
+          "fame": 0,
+          "decksUsed": 0
+        },
+        {
+          "tag": "#QVVQLVRUQ",
+          "name": "MrBlaze78",
+          "fame": 525,
+          "decksUsed": 5
+        },
+        {
+          "tag": "#PLU2QVPGC",
+          "name": "Dennis_Blkn",
+          "fame": 700,
+          "decksUsed": 5
+        },
+        {
+          "tag": "#2JRLUQ9GJ",
+          "name": "AFFEMITWAFFE",
+          "fame": 1500,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#QQVG99LLU",
+          "name": "MethManfred",
+          "fame": 2350,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9L22J8",
+          "name": "100%FAKE",
+          "fame": 1600,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#2GQ8GLJ8J",
+          "name": "Dani",
+          "fame": 1600,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#RJ9Q0Y9Y8",
+          "name": "zDani",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#PLUGRGL9P",
+          "name": "Fexa",
+          "fame": 1700,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#LQJGVYQQ0",
+          "name": "Joni",
+          "fame": 2500,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#RQPJ808Y8",
+          "name": "Negon",
+          "fame": 1800,
+          "decksUsed": 10
+        },
+        {
+          "tag": "#C0RGLQR",
+          "name": "zHuababua13x",
+          "fame": 1900,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#Q2920RYUU",
+          "name": "Maxi",
+          "fame": 1900,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#8J2CP2GU",
+          "name": "KawhiBallGod",
+          "fame": 2000,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2VGL2CVQP",
+          "name": "Viki1",
+          "fame": 2000,
+          "decksUsed": 10
+        },
+        {
+          "tag": "#UVRUU9R2U",
+          "name": "MDMAaaTT",
+          "fame": 2000,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#89RPUGQR",
+          "name": "Shakur",
+          "fame": 2050,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#CR2YJ2VCU",
+          "name": "goonca",
+          "fame": 2050,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G0YQRYRC2",
+          "name": "BongJovi",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#U8JVYYJL",
+          "name": "moxy",
+          "fame": 2100,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#YCP8Y90G9",
+          "name": "Amigo",
+          "fame": 2100,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#9CV892L8J",
+          "name": "moxy",
+          "fame": 2150,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#80RJCR9JL",
+          "name": "Großes Auto",
+          "fame": 2200,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#QG8882JG",
+          "name": "Kronenkrieger",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2GPC02UCP",
+          "name": "HaltDieFresse12",
+          "fame": 2250,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#20GG9PLGU",
+          "name": "Dein Vater",
+          "fame": 2300,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#8PUUGV88",
+          "name": "adri",
+          "fame": 2400,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#CJ0JR9CY",
+          "name": "Dybala",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#228JRQ98UR",
+          "name": "Kleines Auto",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#R8QYG2PC8",
+          "name": "Samu-Lee Bang",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2YYYV9CRL",
+          "name": "Basti 1",
+          "fame": 2500,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#G9LJ9YQV",
+          "name": "mx-rx",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#JR0QR9C9",
+          "name": "keinKäseNach18",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G8PV8JGYL",
+          "name": "ukrohunter187",
+          "fame": 2500,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#P8LRP8G9",
+          "name": "P00TH",
+          "fame": 3200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VQ8Q8GRYP",
+          "name": "Tastaturnsohn92",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20YVLV0",
+          "name": "E555",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#GQLV2L2RR",
+          "name": "Fxbi",
+          "fame": 2550,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2YGP0UPLQ",
+          "name": "DerMeister",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#U2VJQ8URP",
+          "name": "deindad187",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#LUU0J9U9U",
+          "name": "KYRIE",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2RLVVC8R8",
+          "name": "Toby",
+          "fame": 2650,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#82098U08G",
+          "name": "Tobibot",
+          "fame": 2700,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#YGLVC0C2",
+          "name": "Senf",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P2LY2PRV",
+          "name": "MaaaTT",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VGYJGPCLR",
+          "name": "Andi",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CUL0Q2C0P",
+          "name": "Bobr",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#29RPVLURV",
+          "name": "david1602",
+          "fame": 2950,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#V0LQ02LPU",
+          "name": "kana",
+          "fame": 3050,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#898U29VL",
+          "name": "_BärenM4tz_",
+          "fame": 3150,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20L8PVGPRU",
+          "name": "Arclight",
+          "fame": 3200,
+          "decksUsed": 16
+        }
+      ]
+    },
+    "138-0": {
+      "id": "138-0",
+      "seasonId": 138,
+      "sectionIndex": 0,
+      "endedAt": "2026-11-09T09:32:07.000Z",
+      "rank": 1,
+      "trophyChange": 20,
+      "clanFame": 10000,
+      "threshold": 1500,
+      "participants": [
+        {
+          "tag": "#2JRLUQ9GJ",
+          "name": "AFFEMITWAFFE",
+          "fame": 700,
+          "decksUsed": 4
+        },
+        {
+          "tag": "#22YYRVYPJ",
+          "name": "tec01",
+          "fame": 1000,
+          "decksUsed": 7
+        },
+        {
+          "tag": "#LQJGVYQQ0",
+          "name": "Joni",
+          "fame": 1850,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#YCP8Y90G9",
+          "name": "Amigo",
+          "fame": 1650,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#C0RGLQR",
+          "name": "zHuababua13x",
+          "fame": 2850,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#RQPJ808Y8",
+          "name": "Negon",
+          "fame": 1400,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#80RJCR9JL",
+          "name": "Großes Auto",
+          "fame": 2300,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#QQVG99LLU",
+          "name": "MethManfred",
+          "fame": 2950,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2VGL2CVQP",
+          "name": "Viki1",
+          "fame": 1000,
+          "decksUsed": 6
+        },
+        {
+          "tag": "#G8PV8JGYL",
+          "name": "ukrohunter187",
+          "fame": 2000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2GQ8GLJ8J",
+          "name": "Dani",
+          "fame": 1700,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#PLUGRGL9P",
+          "name": "Fexa",
+          "fame": 1400,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#UVRUU9R2U",
+          "name": "MDMAaaTT",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20YVLV0",
+          "name": "E555",
+          "fame": 2100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#RJ9Q0Y9Y8",
+          "name": "zDani",
+          "fame": 1950,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#V0LQ02LPU",
+          "name": "kana",
+          "fame": 1600,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#G0YQRYRC2",
+          "name": "BongJovi",
+          "fame": 1700,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2YGP0UPLQ",
+          "name": "DerMeister",
+          "fame": 2375,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#JR0QR9C9",
+          "name": "keinKäseNach18",
+          "fame": 1900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VQ8Q8GRYP",
+          "name": "Tastaturnsohn92",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#228JRQ98UR",
+          "name": "Kleines Auto",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#82098U08G",
+          "name": "Tobibot",
+          "fame": 2700,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#G9LJ9YQV",
+          "name": "mx-rx",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#GQLV2L2RR",
+          "name": "Fxbi",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#U2VJQ8URP",
+          "name": "deindad187",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#LUU0J9U9U",
+          "name": "KYRIE",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CJ0JR9CY",
+          "name": "Dybala",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#YGLVC0C2",
+          "name": "Senf",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P2LY2PRV",
+          "name": "MaaaTT",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#PLU2QVPGC",
+          "name": "Dennis_Blkn",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QVVQLVRUQ",
+          "name": "MrBlaze78",
+          "fame": 2950,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9L22J8",
+          "name": "100%FAKE",
+          "fame": 1400,
+          "decksUsed": 7
+        },
+        {
+          "tag": "#89RPUGQR",
+          "name": "Shakur",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#U8JVYYJL",
+          "name": "moxy",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CUL0Q2C0P",
+          "name": "Bobr",
+          "fame": 1950,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2GPC02UCP",
+          "name": "HaltDieFresse12",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9CV892L8J",
+          "name": "moxy",
+          "fame": 3000,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#QG8882JG",
+          "name": "Kronenkrieger",
+          "fame": 2650,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#8J2CP2GU",
+          "name": "KawhiBallGod",
+          "fame": 2100,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#8PUUGV88",
+          "name": "adri",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#Q2920RYUU",
+          "name": "Maxi",
+          "fame": 2500,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#P8LRP8G9",
+          "name": "P00TH",
+          "fame": 2650,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#R8QYG2PC8",
+          "name": "Samu-Lee Bang",
+          "fame": 2700,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#2YYYV9CRL",
+          "name": "Basti 1",
+          "fame": 2300,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2RLVVC8R8",
+          "name": "Toby",
+          "fame": 2000,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#20GG9PLGU",
+          "name": "Dein Vater",
+          "fame": 2150,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#VGYJGPCLR",
+          "name": "Andi",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20L8PVGPRU",
+          "name": "Arclight",
+          "fame": 2850,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#29RPVLURV",
+          "name": "david1602",
+          "fame": 2850,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#898U29VL",
+          "name": "_BärenM4tz_",
+          "fame": 3300,
+          "decksUsed": 16
+        }
+      ]
+    },
+    "137-3": {
+      "id": "137-3",
+      "seasonId": 137,
+      "sectionIndex": 3,
+      "endedAt": "2026-11-02T09:58:36.000Z",
+      "rank": 1,
+      "trophyChange": 100,
+      "clanFame": 122650,
+      "threshold": 1500,
+      "participants": [
+        {
+          "tag": "#898U29VL",
+          "name": "_BärenM4tz_",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CJ0JR9CY",
+          "name": "Dybala",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#82098U08G",
+          "name": "Tobibot",
+          "fame": 2500,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#R8QYG2PC8",
+          "name": "Samu-Lee Bang",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#80RJCR9JL",
+          "name": "Großes Auto",
+          "fame": 2900,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#G0YQRYRC2",
+          "name": "BongJovi",
+          "fame": 2100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2YYYV9CRL",
+          "name": "Basti 1",
+          "fame": 1700,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#9L22J8",
+          "name": "100%FAKE",
+          "fame": 2250,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#89RPUGQR",
+          "name": "Shakur",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G9LJ9YQV",
+          "name": "mx-rx",
+          "fame": 1600,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2YGP0UPLQ",
+          "name": "DerMeister",
+          "fame": 2700,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#GQLV2L2RR",
+          "name": "Fxbi",
+          "fame": 2350,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#RJ9Q0Y9Y8",
+          "name": "zDani",
+          "fame": 2900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#U8JVYYJL",
+          "name": "moxy",
+          "fame": 2150,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2JRLUQ9GJ",
+          "name": "AFFEMITWAFFE",
+          "fame": 2150,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#QQVG99LLU",
+          "name": "MethManfred",
+          "fame": 3000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#JR0QR9C9",
+          "name": "Milan",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#8PUUGV88",
+          "name": "adri",
+          "fame": 3150,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2VGL2CVQP",
+          "name": "Viki1",
+          "fame": 1800,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#U2VJQ8URP",
+          "name": "deindad187",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#C0RGLQR",
+          "name": "zHuababua13x",
+          "fame": 3200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#YGLVC0C2",
+          "name": "Senf",
+          "fame": 2900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#PLUGRGL9P",
+          "name": "Fexa",
+          "fame": 1800,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#CUL0Q2C0P",
+          "name": "Bobr",
+          "fame": 2400,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#29RPVLURV",
+          "name": "david1602",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G8PV8JGYL",
+          "name": "ukrohunter187",
+          "fame": 2100,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#22YYRVYPJ",
+          "name": "tec01",
+          "fame": 1350,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#2GQ8GLJ8J",
+          "name": "Dani",
+          "fame": 2000,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2RLVVC8R8",
+          "name": "Toby",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#Q2920RYUU",
+          "name": "Maxi",
+          "fame": 2050,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#P2LY2PRV",
+          "name": "MaaaTT",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20GG9PLGU",
+          "name": "Dein Vater",
+          "fame": 3000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P8CQJYJY",
+          "name": "UltraLord",
+          "fame": 0,
+          "decksUsed": 0
+        },
+        {
+          "tag": "#8CUP9LL0V",
+          "name": "Steff",
+          "fame": 0,
+          "decksUsed": 0
+        },
+        {
+          "tag": "#2GPC02UCP",
+          "name": "HaltDieFresse12",
+          "fame": 2900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9CV892L8J",
+          "name": "moxy",
+          "fame": 2250,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#LQJGVYQQ0",
+          "name": "Joni",
+          "fame": 2500,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#UVRUU9R2U",
+          "name": "MDMAaaTT",
+          "fame": 2000,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#QG8882JG",
+          "name": "Kronenkrieger",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VGYJGPCLR",
+          "name": "Andi",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20L8PVGPRU",
+          "name": "Arclight",
+          "fame": 3200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P8LRP8G9",
+          "name": "P00TH",
+          "fame": 2550,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#YCP8Y90G9",
+          "name": "Amigo",
+          "fame": 2250,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#QVVQLVRUQ",
+          "name": "MrBlaze78",
+          "fame": 2050,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#LUU0J9U9U",
+          "name": "KYRIE",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VQ8Q8GRYP",
+          "name": "Tastaturnsohn92",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#8J2CP2GU",
+          "name": "KawhiBallGod",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#RQPJ808Y8",
+          "name": "Negon",
+          "fame": 2250,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#228JRQ98UR",
+          "name": "Kleines Auto",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#PLU2QVPGC",
+          "name": "Dennis_Blkn",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#V0LQ02LPU",
+          "name": "kana",
+          "fame": 3100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20YVLV0",
+          "name": "E555",
+          "fame": 2100,
+          "decksUsed": 13
+        }
+      ]
+    },
+    "137-2": {
+      "id": "137-2",
+      "seasonId": 137,
+      "sectionIndex": 2,
+      "endedAt": "2026-10-26T09:55:06.000Z",
+      "rank": 2,
+      "trophyChange": 10,
+      "clanFame": 8540,
+      "threshold": 1500,
+      "participants": [
+        {
+          "tag": "#P8CQJYJY",
+          "name": "UltraLord",
+          "fame": 0,
+          "decksUsed": 0
+        },
+        {
+          "tag": "#8CUP9LL0V",
+          "name": "Steff",
+          "fame": 0,
+          "decksUsed": 0
+        },
+        {
+          "tag": "#PLUGRGL9P",
+          "name": "Fexa",
+          "fame": 1200,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#LQJGVYQQ0",
+          "name": "Joni",
+          "fame": 1600,
+          "decksUsed": 10
+        },
+        {
+          "tag": "#9L22J8",
+          "name": "100%FAKE",
+          "fame": 1800,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#22YYRVYPJ",
+          "name": "tec01",
+          "fame": 1100,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#LUU0J9U9U",
+          "name": "KYRIE",
+          "fame": 1400,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#PLU2QVPGC",
+          "name": "Dennis_Blkn",
+          "fame": 1500,
+          "decksUsed": 9
+        },
+        {
+          "tag": "#82098U08G",
+          "name": "Tobibot",
+          "fame": 1600,
+          "decksUsed": 10
+        },
+        {
+          "tag": "#RJ9Q0Y9Y8",
+          "name": "zDani",
+          "fame": 2150,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#JR0QR9C9",
+          "name": "Milan",
+          "fame": 1600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#89RPUGQR",
+          "name": "Shakur",
+          "fame": 2350,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20GG9PLGU",
+          "name": "Dein Vater",
+          "fame": 1800,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#29RPVLURV",
+          "name": "david1602",
+          "fame": 1900,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2GQ8GLJ8J",
+          "name": "Dani",
+          "fame": 1900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QVVQLVRUQ",
+          "name": "MrBlaze78",
+          "fame": 1950,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#G8PV8JGYL",
+          "name": "ukrohunter187",
+          "fame": 2000,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#2YGP0UPLQ",
+          "name": "DerMeister",
+          "fame": 2100,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#QQVG99LLU",
+          "name": "MethManfred",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#8PUUGV88",
+          "name": "adri",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#C0RGLQR",
+          "name": "zHuababua13x",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CJ0JR9CY",
+          "name": "Dybala",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G0YQRYRC2",
+          "name": "BongJovi",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2JRLUQ9GJ",
+          "name": "AFFEMITWAFFE",
+          "fame": 2200,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#Q2920RYUU",
+          "name": "Maxi",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#8J2CP2GU",
+          "name": "KawhiBallGod",
+          "fame": 2500,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#228JRQ98UR",
+          "name": "Kleines Auto",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20YVLV0",
+          "name": "E555",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2YYYV9CRL",
+          "name": "Basti 1",
+          "fame": 2250,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#898U29VL",
+          "name": "_BärenM4tz_",
+          "fame": 2275,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#VQ8Q8GRYP",
+          "name": "Tastaturnsohn92",
+          "fame": 2275,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#YCP8Y90G9",
+          "name": "Amigo",
+          "fame": 2375,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#G9LJ9YQV",
+          "name": "mx-rx",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#UVRUU9R2U",
+          "name": "MDMAaaTT",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VGYJGPCLR",
+          "name": "Andi",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#V0LQ02LPU",
+          "name": "kana",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#R8QYG2PC8",
+          "name": "Samu-Lee Bang",
+          "fame": 2500,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2VGL2CVQP",
+          "name": "Viki1",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QG8882JG",
+          "name": "Kronenkrieger",
+          "fame": 2550,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#U2VJQ8URP",
+          "name": "deindad187",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2RLVVC8R8",
+          "name": "Toby",
+          "fame": 2650,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#GQLV2L2RR",
+          "name": "Fxbi",
+          "fame": 2700,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#U8JVYYJL",
+          "name": "moxy",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P8LRP8G9",
+          "name": "P00TH",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#RQPJ808Y8",
+          "name": "Negon",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#80RJCR9JL",
+          "name": "Großes Auto",
+          "fame": 2850,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#YGLVC0C2",
+          "name": "Senf",
+          "fame": 2850,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P2LY2PRV",
+          "name": "MaaaTT",
+          "fame": 2900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2GPC02UCP",
+          "name": "HaltDieFresse12",
+          "fame": 2900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CUL0Q2C0P",
+          "name": "Bobr",
+          "fame": 3050,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9CV892L8J",
+          "name": "moxy",
+          "fame": 3100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20L8PVGPRU",
+          "name": "Arclight",
+          "fame": 3500,
+          "decksUsed": 16
+        }
+      ]
+    },
+    "137-1": {
+      "id": "137-1",
+      "seasonId": 137,
+      "sectionIndex": 1,
+      "endedAt": "2026-10-19T09:55:05.000Z",
+      "rank": 3,
+      "trophyChange": -5,
+      "clanFame": 7340,
+      "threshold": 1500,
+      "participants": [
+        {
+          "tag": "#P8CQJYJY",
+          "name": "UltraLord",
+          "fame": 0,
+          "decksUsed": 0
+        },
+        {
+          "tag": "#8CUP9LL0V",
+          "name": "Steff",
+          "fame": 0,
+          "decksUsed": 0
+        },
+        {
+          "tag": "#PLUGRGL9P",
+          "name": "Fexa",
+          "fame": 1700,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#22YYRVYPJ",
+          "name": "tec01",
+          "fame": 1450,
+          "decksUsed": 10
+        },
+        {
+          "tag": "#2VGL2CVQP",
+          "name": "Viki1",
+          "fame": 1500,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2YGP0UPLQ",
+          "name": "DerMeister",
+          "fame": 1600,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#LQJGVYQQ0",
+          "name": "Joni",
+          "fame": 2000,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#2GQ8GLJ8J",
+          "name": "Dani",
+          "fame": 1750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#RJ9Q0Y9Y8",
+          "name": "zDani",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QQVG99LLU",
+          "name": "MethManfred",
+          "fame": 1800,
+          "decksUsed": 11
+        },
+        {
+          "tag": "#29RPVLURV",
+          "name": "david1602",
+          "fame": 1800,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#20GG9PLGU",
+          "name": "Dein Vater",
+          "fame": 1800,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#RQPJ808Y8",
+          "name": "Negon",
+          "fame": 1900,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#8J2CP2GU",
+          "name": "KawhiBallGod",
+          "fame": 2500,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#2JRLUQ9GJ",
+          "name": "AFFEMITWAFFE",
+          "fame": 2000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#U2VJQ8URP",
+          "name": "deindad187",
+          "fame": 2000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QG8882JG",
+          "name": "Kronenkrieger",
+          "fame": 2550,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#PLU2QVPGC",
+          "name": "Dennis_Blkn",
+          "fame": 2100,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#2YYYV9CRL",
+          "name": "Basti 1",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9L22J8",
+          "name": "100%FAKE",
+          "fame": 2650,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#G9LJ9YQV",
+          "name": "mx-rx",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#R8QYG2PC8",
+          "name": "Samu-Lee Bang",
+          "fame": 2250,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#QVVQLVRUQ",
+          "name": "MrBlaze78",
+          "fame": 2350,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#G8PV8JGYL",
+          "name": "ukrohunter187",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VQ8Q8GRYP",
+          "name": "Tastaturnsohn92",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#228JRQ98UR",
+          "name": "Kleines Auto",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CJ0JR9CY",
+          "name": "Dybala",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P8LRP8G9",
+          "name": "P00TH",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#80RJCR9JL",
+          "name": "Großes Auto",
+          "fame": 2500,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#U8JVYYJL",
+          "name": "moxy",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#CUL0Q2C0P",
+          "name": "Bobr",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VGYJGPCLR",
+          "name": "Andi",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2RLVVC8R8",
+          "name": "Toby",
+          "fame": 2550,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#82098U08G",
+          "name": "Tobibot",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#8PUUGV88",
+          "name": "adri",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#UVRUU9R2U",
+          "name": "MDMAaaTT",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G0YQRYRC2",
+          "name": "BongJovi",
+          "fame": 2700,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20L8PVGPRU",
+          "name": "Arclight",
+          "fame": 2700,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20YVLV0",
+          "name": "E555",
+          "fame": 2700,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#898U29VL",
+          "name": "_BärenM4tz_",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#Q2920RYUU",
+          "name": "Maxi",
+          "fame": 2800,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#YCP8Y90G9",
+          "name": "Amigo",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#V0LQ02LPU",
+          "name": "kana",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#YGLVC0C2",
+          "name": "Senf",
+          "fame": 2850,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9CV892L8J",
+          "name": "moxy",
+          "fame": 2950,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#LUU0J9U9U",
+          "name": "KYRIE",
+          "fame": 3000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#89RPUGQR",
+          "name": "Shakur",
+          "fame": 3100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#C0RGLQR",
+          "name": "zHuababua13x",
+          "fame": 3100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P2LY2PRV",
+          "name": "MaaaTT",
+          "fame": 3100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2GPC02UCP",
+          "name": "HaltDieFresse12",
+          "fame": 3100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#GQLV2L2RR",
+          "name": "Fxbi",
+          "fame": 3200,
+          "decksUsed": 16
+        }
+      ]
+    },
+    "137-0": {
+      "id": "137-0",
+      "seasonId": 137,
+      "sectionIndex": 0,
+      "endedAt": "2026-10-12T09:56:15.000Z",
+      "rank": 3,
+      "trophyChange": -5,
+      "clanFame": 7357,
+      "threshold": 1500,
+      "participants": [
+        {
+          "tag": "#CUL0Q2C0P",
+          "name": "Bobr",
+          "fame": 2150,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#2GQ8GLJ8J",
+          "name": "Dani",
+          "fame": 1700,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#GQLV2L2RR",
+          "name": "Fxbi",
+          "fame": 2500,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#P8CQJYJY",
+          "name": "UltraLord",
+          "fame": 925,
+          "decksUsed": 7
+        },
+        {
+          "tag": "#QVVQLVRUQ",
+          "name": "MrBlaze78",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#20GG9PLGU",
+          "name": "Dein Vater",
+          "fame": 1750,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#8CUP9LL0V",
+          "name": "Steff",
+          "fame": 1450,
+          "decksUsed": 10
+        },
+        {
+          "tag": "#2VGL2CVQP",
+          "name": "Viki1",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#V0LQ02LPU",
+          "name": "kana",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9L22J8",
+          "name": "100%FAKE",
+          "fame": 2900,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#U2VJQ8URP",
+          "name": "deindad187",
+          "fame": 2100,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#UVRUU9R2U",
+          "name": "MDMAaaTT",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#PLU2QVPGC",
+          "name": "Dennis_Blkn",
+          "fame": 2000,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#22YYRVYPJ",
+          "name": "tec01",
+          "fame": 1450,
+          "decksUsed": 8
+        },
+        {
+          "tag": "#29RPVLURV",
+          "name": "david1602",
+          "fame": 2300,
+          "decksUsed": 15
+        },
+        {
+          "tag": "#Q2920RYUU",
+          "name": "Maxi",
+          "fame": 2400,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#P8LRP8G9",
+          "name": "P00TH",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#C0RGLQR",
+          "name": "zHuababua13x",
+          "fame": 3050,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#LQJGVYQQ0",
+          "name": "Joni",
+          "fame": 2450,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#YCP8Y90G9",
+          "name": "Amigo",
+          "fame": 2200,
+          "decksUsed": 13
+        },
+        {
+          "tag": "#2YGP0UPLQ",
+          "name": "DerMeister",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2JRLUQ9GJ",
+          "name": "AFFEMITWAFFE",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#PLUGRGL9P",
+          "name": "Fexa",
+          "fame": 2300,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#VQ8Q8GRYP",
+          "name": "Tastaturnsohn92",
+          "fame": 2200,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#82098U08G",
+          "name": "Tobibot",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#8J2CP2GU",
+          "name": "KawhiBallGod",
+          "fame": 2700,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#8PUUGV88",
+          "name": "adri",
+          "fame": 2450,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#VGYJGPCLR",
+          "name": "Andi",
+          "fame": 2550,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G8PV8JGYL",
+          "name": "ukrohunter187",
+          "fame": 2400,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2RLVVC8R8",
+          "name": "Toby",
+          "fame": 1900,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#QG8882JG",
+          "name": "Kronenkrieger",
+          "fame": 2300,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20YVLV0",
+          "name": "E555",
+          "fame": 1900,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#CJ0JR9CY",
+          "name": "Dybala",
+          "fame": 2300,
+          "decksUsed": 14
+        },
+        {
+          "tag": "#G0YQRYRC2",
+          "name": "BongJovi",
+          "fame": 2000,
+          "decksUsed": 12
+        },
+        {
+          "tag": "#LUU0J9U9U",
+          "name": "KYRIE",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#89RPUGQR",
+          "name": "Shakur",
+          "fame": 2550,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#RJ9Q0Y9Y8",
+          "name": "zDani",
+          "fame": 2550,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#G9LJ9YQV",
+          "name": "mx-rx",
+          "fame": 2600,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#YGLVC0C2",
+          "name": "Senf",
+          "fame": 2750,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#228JRQ98UR",
+          "name": "Kleines Auto",
+          "fame": 2500,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#U8JVYYJL",
+          "name": "moxy",
+          "fame": 2800,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#P2LY2PRV",
+          "name": "MaaaTT",
+          "fame": 2550,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2YYYV9CRL",
+          "name": "Basti 1",
+          "fame": 3000,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#20L8PVGPRU",
+          "name": "Arclight",
+          "fame": 2950,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#R8QYG2PC8",
+          "name": "Samu-Lee Bang",
+          "fame": 2850,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#80RJCR9JL",
+          "name": "Großes Auto",
+          "fame": 3100,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#QQVG99LLU",
+          "name": "MethManfred",
+          "fame": 3150,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#898U29VL",
+          "name": "_BärenM4tz_",
+          "fame": 2950,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#2GPC02UCP",
+          "name": "HaltDieFresse12",
+          "fame": 2900,
+          "decksUsed": 16
+        },
+        {
+          "tag": "#9CV892L8J",
+          "name": "moxy",
+          "fame": 3300,
+          "decksUsed": 16
+        }
+      ]
+    }
+  }
+}
