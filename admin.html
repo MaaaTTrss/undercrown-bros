@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin · UndercrownBros.</title>
+<link rel="icon" href="assets/crest.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="flagbar"><span></span><span></span><span></span></div>
+<header class="hero">
+  <img class="crest" src="assets/crest.svg" alt="">
+  <div class="hero-text">
+    <h1>Admin-Bereich</h1>
+    <p class="motto">Nur für Anführer und Vizes.</p>
+    <p class="tag"><a href="./" style="color:inherit">← Zurück zur Übersicht</a></p>
+  </div>
+</header>
+
+<main>
+  <p id="msg" class="notice" hidden></p>
+
+  <section id="login" class="admin-card" hidden>
+    <h2>Anmelden</h2>
+    <form id="login-form">
+      <div class="field">
+        <label for="pw">Admin-Passwort</label>
+        <input id="pw" type="password" autocomplete="current-password" required>
+      </div>
+      <button class="btn gold" type="submit">Anmelden</button>
+    </form>
+  </section>
+
+  <section id="setup" class="admin-card" hidden>
+    <h2>Einrichtung</h2>
+    <p>Einmalig: Hier wird der GitHub-Zugang mit einem Admin-Passwort verschlüsselt gespeichert. Danach melden sich Anführer und Vizes nur noch mit dem Passwort an.</p>
+    <form id="setup-form">
+      <div class="field">
+        <label for="token">GitHub-Zugangsschlüssel (Token)</label>
+        <input id="token" type="password" autocomplete="off" required>
+        <small>Nur mit Schreibrecht auf „Contents“ für dieses eine Projekt.</small>
+      </div>
+      <div class="field">
+        <label for="pw1">Neues Admin-Passwort</label>
+        <input id="pw1" type="password" autocomplete="new-password" minlength="10" required>
+        <small>Mindestens 10 Zeichen. Gebt es nur Anführern und Vizes.</small>
+      </div>
+      <div class="field">
+        <label for="pw2">Passwort wiederholen</label>
+        <input id="pw2" type="password" autocomplete="new-password" minlength="10" required>
+      </div>
+      <button class="btn gold" type="submit">Speichern</button>
+    </form>
+  </section>
+
+  <div id="panel" hidden>
+    <section class="admin-card">
+      <h2>Regeln</h2>
+      <div class="field">
+        <label for="minFame">Mindestpunkte pro Kriegswoche</label>
+        <input id="minFame" type="number" min="0" step="100">
+        <small>Gilt ab der nächsten abgeschlossenen Kriegswoche. Bereits bewertete Wochen bleiben so, wie sie waren.</small>
+      </div>
+      <div class="field">
+        <label for="windowWeeks">Zweite Mahnung innerhalb von … Wochen = raus</label>
+        <input id="windowWeeks" type="number" min="1" max="12" step="1">
+      </div>
+      <div class="field">
+        <label for="countFrom">Mahnungen zählen ab</label>
+        <input id="countFrom" type="date">
+        <small>Nur Kriege, die an oder nach diesem Datum beginnen, werden bewertet. Der laufende Krieg wird erst bewertet, wenn er vorbei ist.</small>
+      </div>
+    </section>
+
+    <section class="admin-card">
+      <h2>Mahnungen</h2>
+      <p class="hint">Eine Mahnung löschen, z. B. wenn jemand abgesprochen gefehlt hat.</p>
+      <ul class="warnlog wl-admin" id="warn-admin"></ul>
+      <h3>Gelöschte Mahnungen</h3>
+      <ul class="warnlog wl-admin" id="removed-admin"></ul>
+    </section>
+
+    <section class="admin-card">
+      <h2>Mahnung von Hand vergeben</h2>
+      <div class="field">
+        <label for="manual-member">Spieler</label>
+        <select id="manual-member"></select>
+      </div>
+      <div class="field">
+        <label for="manual-note">Grund</label>
+        <input id="manual-note" type="text" maxlength="120" placeholder="z. B. Regelverstoß im Clan-Chat">
+      </div>
+      <button class="btn" type="button" id="manual-add">Mahnung hinzufügen</button>
+      <ul class="warnlog wl-admin" id="manual-admin" style="margin-top:12px"></ul>
+    </section>
+
+    <div class="toolbar">
+      <button class="btn gold" type="button" id="save">💾 Änderungen speichern</button>
+      <button class="btn" type="button" id="logout">Abmelden</button>
+      <button class="btn" type="button" id="reset">Passwort ändern</button>
+    </div>
+  </div>
+</main>
+<div class="toast" id="toast" hidden></div>
+<script src="admin.js"></script>
+</body>
+</html>

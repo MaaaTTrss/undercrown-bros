@@ -1,0 +1,62 @@
+name: Clandaten aktualisieren
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'   # alle 3 Stunden
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Logik testen
+        run: node --test scripts/compute.test.mjs
+
+      - name: Daten von Clash Royale holen
+        env:
+          CR_API_KEY: ${{ secrets.CR_API_KEY }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          if [ -z "$CR_API_KEY" ]; then
+            echo "::warning::CR_API_KEY ist noch nicht hinterlegt, Seite wird ohne neue Daten veröffentlicht."
+          else
+            node scripts/update.mjs
+          fi
+
+      - name: Daten speichern
+        run: |
+          git config user.name "UndercrownBros Tracker"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Clandaten aktualisiert"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4

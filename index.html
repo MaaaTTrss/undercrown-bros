@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UndercrownBros. · Clankrieg-Tracker</title>
+<meta name="description" content="Kriegspunkte, Mahnungen und Status aller Mitglieder der UndercrownBros.">
+<link rel="icon" href="assets/crest.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="flagbar"><span></span><span></span><span></span></div>
+
+<header class="hero">
+  <img class="crest" src="assets/crest.svg" alt="">
+  <div class="hero-text">
+    <h1 id="clan-name">UndercrownBros.</h1>
+    <p class="motto">Kein normaler Clan, sondern eine Bruderschaft.</p>
+    <p class="tag" id="clan-tag">#C2C2V8C</p>
+  </div>
+</header>
+
+<section class="stats" id="stats"></section>
+
+<nav class="tabs" role="tablist">
+  <button class="tab active" data-tab="week" role="tab">Diese Woche</button>
+  <button class="tab" data-tab="status" role="tab">Status</button>
+  <button class="tab" data-tab="warnings" role="tab">Mahnungen</button>
+  <button class="tab" data-tab="rules" role="tab">Regeln</button>
+</nav>
+
+<main>
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Spieler suchen …" autocomplete="off">
+    <button id="copy-chat" class="btn gold" type="button">📋 Chat-Nachricht kopieren</button>
+  </div>
+  <p id="notice" class="notice" hidden></p>
+
+  <section class="panel active" id="panel-week">
+    <p class="hint" id="week-hint"></p>
+    <ol class="board" id="week-board"></ol>
+  </section>
+
+  <section class="panel" id="panel-status">
+    <div class="legend">
+      <span class="pill ok">Sicher</span>
+      <span class="pill warned">1 Mahnung</span>
+      <span class="pill out">Raus</span>
+    </div>
+    <div class="table-wrap"><table class="status-table" id="status-table"></table></div>
+  </section>
+
+  <section class="panel" id="panel-warnings">
+    <ul class="warnlog" id="warnlog"></ul>
+  </section>
+
+  <section class="panel" id="panel-rules">
+    <div class="rules" id="rules"></div>
+  </section>
+</main>
+
+<footer>
+  <span id="updated">Lade Daten …</span>
+  <a href="admin.html">Admin</a>
+</footer>
+<div class="toast" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
