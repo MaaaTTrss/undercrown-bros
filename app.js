@@ -102,18 +102,6 @@
         el('div', { class: 'stat-body' }, el('div', { class: 'label' }, l), el('div', { class: 'value ' + cls }, v), el('div', { class: 'stat-sub' }, sub)))));
   }
 
-  // Rows slide in as they scroll into view.
-  const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
-    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { rootMargin: '0px 0px -30px 0px' }) : null;
-  if (io) document.documentElement.classList.add('can-reveal');
-  function observeReveal() {
-    if (!io) return;
-    document.querySelectorAll('.reveal:not(.in)').forEach((n) => io.observe(n));
-  }
-  // Safety net: if the observer never fires (old browser, screenshot tools), just show everything.
-  setTimeout(() => { if (!document.querySelector('.reveal.in')) document.querySelectorAll('.reveal').forEach((n) => n.classList.add('in')); }, 1500);
-
   function sortedByWeek() {
     return state.members.slice().sort((a, b) => b.current.fame - a.current.fame || b.current.decksUsed - a.current.decksUsed || a.name.localeCompare(b.name));
   }
@@ -139,7 +127,7 @@
     $('history').replaceChildren(...weeks.map((w) => {
       const colo = w.clanFame > 10000;
       const tc = w.trophyChange || 0;
-      return el('div', { class: 'hist frame reveal' + (w.rank === 1 ? ' win' : '') },
+      return el('div', { class: 'hist frame' + (w.rank === 1 ? ' win' : '') },
         el('div', { class: 'hist-date' }, 'bis ' + short.format(new Date(w.endedAt))),
         el('span', { class: 'medal big m' + w.rank }, w.rank),
         el('div', { class: 'hist-place' }, colo ? 'Kolosseum' : 'Platz ' + w.rank),
@@ -187,7 +175,7 @@
       lastGroup = g;
       const pct = Math.min(100, (m.current.fame / min) * 100);
       const done = m.current.fame >= min;
-      rows.push(el('li', { class: 'row reveal ' + (m.status !== 'ok' ? m.status : '') + (done ? ' done' : '') + (g === 'behind' ? ' behind' : '') + (i < 3 && m.current.fame ? ' top' + (i + 1) : '') },
+      rows.push(el('li', { class: 'row ' + (m.status !== 'ok' ? m.status : '') + (done ? ' done' : '') + (g === 'behind' ? ' behind' : '') + (i < 3 && m.current.fame ? ' top' + (i + 1) : '') },
         el('div', { class: 'rank' + (i < 3 ? ' r' + (i + 1) : '') }, el('span', {}, i + 1)),
         el('div', { class: 'who' },
           el('div', { class: 'name' }, i === 0 && m.current.fame ? icon('i-crown', 'row-crown') : null, el('span', { class: 'nm' }, m.name), el('span', { class: 'role role-' + m.role }, ROLES[m.role] || ''),
@@ -209,12 +197,9 @@
       const pos = at > 0 && rows[at - 1].classList.contains('group') ? at - 1 : at;
       rows.splice(pos, 0, el('li', { class: 'river', 'aria-hidden': 'true' },
         el('img', { class: 'bridge l', src: 'assets/bridge.svg', alt: '' }),
-        el('img', { class: 'bridge r', src: 'assets/bridge.svg', alt: '' }),
-        el('img', { class: 'on-bridge l', src: 'assets/troop-knight-blue.svg', alt: '' }),
-        el('img', { class: 'on-bridge r flip', src: 'assets/troop-knight-red.svg', alt: '' })));
+        el('img', { class: 'bridge r', src: 'assets/bridge.svg', alt: '' })));
     }
     $('week-board').replaceChildren(...(rows.length ? rows : [el('li', { class: 'empty frame' }, filter === 'open' ? 'Alle haben heute schon gespielt. 💪' : 'Keine Spieler gefunden.')]));
-    observeReveal();
   }
 
   function renderStatus() {
@@ -299,7 +284,6 @@
 
   function renderAll() {
     renderHero(); renderRace(); renderStats(); renderPodium(); renderHistory(); renderWeek(); renderStatus(); renderWarnings(); renderRules();
-    observeReveal();
     $('updated').textContent = 'Zuletzt aktualisiert: ' + dtf.format(new Date(state.updatedAt)) + ' Uhr';
   }
 

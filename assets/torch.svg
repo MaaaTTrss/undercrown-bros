@@ -6,8 +6,8 @@
     <linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c47a36"/><stop offset="1" stop-color="#7a3e14"/></linearGradient>
   </defs>
   <style>
-    .fl { transform-origin: 20px 40px; animation: fl .5s ease-in-out infinite alternate; }
-    .gl { animation: gl .7s ease-in-out infinite alternate; }
+    .fl { transform-origin: 20px 40px;  }
+    .gl {  }
     @keyframes fl { to { transform: scale(.88, 1.1) skewX(4deg); } }
     @keyframes gl { to { opacity: .6; } }
     @media (prefers-reduced-motion: reduce) { .fl, .gl { animation: none; } }

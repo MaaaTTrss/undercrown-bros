@@ -6,7 +6,7 @@
     <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0a0"/><stop offset="1" stop-color="#e3a400"/></linearGradient>
   </defs>
   <style>
-    .fl { transform-box: fill-box; transform-origin: 0 50%; animation: fl 2.2s ease-in-out infinite; }
+    .fl { transform-box: fill-box; transform-origin: 0 50%;  }
     @keyframes fl { 50% { transform: skewY(6deg) scaleX(.9); } }
     @media (prefers-reduced-motion: reduce) { .fl { animation: none; } }
   </style>

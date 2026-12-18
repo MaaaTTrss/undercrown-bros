@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 560" width="150" height="560">
+  <defs>
+    <linearGradient id="st" x1="0" x2="1"><stop offset="0" stop-color="#3b4560"/><stop offset=".5" stop-color="#58637f"/><stop offset="1" stop-color="#2d3550"/></linearGradient>
+    <linearGradient id="cl" x1="0" x2="1"><stop offset="0" stop-color="#123c8f"/><stop offset=".5" stop-color="#2464d6"/><stop offset="1" stop-color="#0f3279"/></linearGradient>
+    <linearGradient id="gd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a1"/><stop offset=".5" stop-color="#f6c443"/><stop offset="1" stop-color="#c98a14"/></linearGradient>
+  </defs>
+  <!-- stone pillar -->
+  <rect x="58" y="0" width="34" height="560" fill="url(#st)"/>
+  <g stroke="#232a40" stroke-width="2" opacity=".6">
+    <path d="M58 70h34M58 140h34M58 210h34M58 280h34M58 350h34M58 420h34M58 490h34"/>
+    <path d="M75 0v70M68 70v70M82 140v70M70 210v70M80 280v70M72 350v70M78 420v70M70 490v70"/>
+  </g>
+  <rect x="58" y="0" width="5" height="560" fill="#fff" opacity=".08"/>
+  <!-- gold rod -->
+  <rect x="18" y="44" width="114" height="10" rx="5" fill="url(#gd)" stroke="#7a4f06" stroke-width="2"/>
+  <circle cx="16" cy="49" r="8" fill="url(#gd)" stroke="#7a4f06" stroke-width="2"/>
+  <circle cx="134" cy="49" r="8" fill="url(#gd)" stroke="#7a4f06" stroke-width="2"/>
+  <!-- banner cloth -->
+  <path d="M26 54h98v250l-49 34-49-34z" fill="#0a1f52"/>
+  <path d="M30 54h90v244l-45 31-45-31z" fill="url(#cl)"/>
+  <path d="M30 54h90v244l-45 31-45-31z" fill="none" stroke="url(#gd)" stroke-width="5"/>
+  <path d="M40 54v236M110 54v236" stroke="#fff" stroke-opacity=".07" stroke-width="6"/>
+  <!-- crown -->
+  <g transform="translate(75 150)">
+    <path d="M-30 18l-6-34 18 14 18-26 18 26 18-14-6 34z" fill="url(#gd)" stroke="#7a4f06" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="-31" y="18" width="62" height="10" rx="3" fill="url(#gd)" stroke="#7a4f06" stroke-width="3"/>
+    <circle cx="0" cy="-12" r="5" fill="#e0344a" stroke="#7a1020" stroke-width="2"/>
+    <circle cx="-18" cy="6" r="3.5" fill="#5ad1ff"/><circle cx="18" cy="6" r="3.5" fill="#5ad1ff"/>
+  </g>
+  <!-- crossed swords -->
+  <g transform="translate(75 240)" stroke-linecap="round">
+    <path d="M-24 -24L20 20M24 -24L-20 20" stroke="#dfe7f5" stroke-width="6"/>
+    <path d="M-24 -24L20 20M24 -24L-20 20" stroke="#9aa9c4" stroke-width="2"/>
+    <path d="M12 12l14 14M-12 12l-14 14" stroke="#7a4f06" stroke-width="7"/>
+    <path d="M6 22l14-14M-6 22l-14-14" stroke="url(#gd)" stroke-width="5"/>
+  </g>
+  <!-- tassels -->
+  <g fill="url(#gd)" stroke="#7a4f06" stroke-width="1.5">
+    <path d="M75 330v14"/><circle cx="75" cy="350" r="6"/>
+  </g>
+  <!-- small stone ledge with shield further down -->
+  <rect x="44" y="430" width="62" height="12" rx="3" fill="#6a7593" stroke="#232a40" stroke-width="2"/>
+  <path d="M55 442h40v26c0 14-20 24-20 24s-20-10-20-24z" fill="#b3202f" stroke="url(#gd)" stroke-width="4"/>
+  <path d="M75 450v34M62 464h26" stroke="#ffd65a" stroke-width="4"/>
+</svg>
