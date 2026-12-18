@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 80">
+  <!-- Original artwork: wooden bridge over the arena river. -->
+  <defs><linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c98a4a"/><stop offset="1" stop-color="#8a4f1e"/></linearGradient></defs>
+  <rect x="10" y="2" width="76" height="76" rx="6" fill="url(#w)" stroke="#3b1f08" stroke-width="4"/>
+  <g stroke="#5a3010" stroke-width="3" opacity=".75"><path d="M10 17 H86 M10 32 H86 M10 47 H86 M10 62 H86"/></g>
+  <g fill="#f2c48c" opacity=".35"><rect x="14" y="5" width="68" height="3"/><rect x="14" y="35" width="68" height="3"/></g>
+  <rect x="2" y="0" width="12" height="80" rx="5" fill="#7a3e14" stroke="#3b1f08" stroke-width="3.5"/>
+  <rect x="82" y="0" width="12" height="80" rx="5" fill="#7a3e14" stroke="#3b1f08" stroke-width="3.5"/>
+  <g fill="#c9d2ea" stroke="#3b1f08" stroke-width="2"><circle cx="8" cy="10" r="3"/><circle cx="8" cy="70" r="3"/><circle cx="88" cy="10" r="3"/><circle cx="88" cy="70" r="3"/></g>
+</svg>

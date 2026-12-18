@@ -107,6 +107,7 @@
   </div>
 
   <div class="stats" id="stats"></div>
+  <div class="podium" id="podium" hidden></div>
 </section>
 
 <div class="arena">
@@ -122,7 +123,6 @@
   <p id="notice" class="notice" hidden></p>
 
   <section class="panel active" id="panel-week">
-    <div class="podium" id="podium" hidden></div>
     <div class="toolbar">
       <input id="search" type="search" placeholder="Spieler suchen …" autocomplete="off">
       <div class="seg" role="group" aria-label="Filter">
@@ -132,7 +132,11 @@
       </div>
     </div>
     <p class="hint" id="week-hint"></p>
-    <ol class="board" id="week-board"></ol>
+    <div class="field">
+      <img class="field-towers top" src="assets/towers-red.svg" alt="" aria-hidden="true">
+      <ol class="board" id="week-board"></ol>
+      <img class="field-towers bottom" src="assets/towers-blue.svg" alt="" aria-hidden="true">
+    </div>
   </section>
 
   <section class="panel" id="panel-status">

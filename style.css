@@ -394,18 +394,11 @@ footer a { color: var(--muted); }
 .arena {
   position: relative; margin-top: 48px; padding-top: 0;
   background:
-    radial-gradient(120% 60% at 50% 0, rgba(255,255,255,.10), transparent 60%),
-    radial-gradient(140% 100% at 50% 50%, transparent 55%, rgba(4,20,10,.55)),
-    repeating-conic-gradient(#37863f 0 25%, #307737 0 50%) 0 0 / 64px 64px;
-  box-shadow: inset 0 18px 30px -12px rgba(0,0,0,.45);
-}
-.arena::before {
-  /* little flowers / grass tufts sprinkled over the field */
-  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
-  background:
-    radial-gradient(circle, #ffe680 0 2px, transparent 3px) 13px 21px / 157px 131px,
-    radial-gradient(circle, #ffffff 0 2px, transparent 3px) 91px 77px / 211px 173px,
-    radial-gradient(circle, #ff8fa3 0 2px, transparent 3px) 47px 141px / 263px 197px;
+    radial-gradient(120% 50% at 50% 0, rgba(255,255,255,.06), transparent 60%),
+    linear-gradient(90deg, rgba(0,0,0,.25) 2px, transparent 2px) 0 0 / 80px 40px,
+    linear-gradient(0deg, rgba(0,0,0,.25) 2px, transparent 2px) 0 0 / 80px 40px,
+    linear-gradient(90deg, rgba(0,0,0,.25) 2px, transparent 2px) 40px 20px / 80px 40px,
+    linear-gradient(180deg, #24346a, #1b2858);
 }
 .wall {
   height: 56px; margin-top: -28px; position: relative; z-index: 6;
@@ -421,8 +414,6 @@ footer a { color: var(--muted); }
 }
 .arena #search, .arena #search2 { background: rgba(8,20,52,.92); }
 .arena .seg { background: rgba(8,20,52,.92); }
-.arena .podium .pod-name, .arena .pod-sub { text-shadow: 0 1px 2px rgba(0,0,0,.9); color: #fff; }
-.arena .pod-sub { color: #d9f5df; }
 .arena .notice { background: rgba(42,33,80,.95); }
 
 /* Player group headers */
@@ -500,3 +491,48 @@ footer a { color: var(--muted); }
   .can-reveal .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
 }
 .arena .legend .pill { background-color: rgba(8,20,52,.92); }
+
+/* ===== Battle field for the player list ===== */
+.podium { margin: 18px 0 0; }
+.field {
+  position: relative; margin-top: 4px; padding: 10px 14px 12px; border-radius: 20px;
+  background:
+    radial-gradient(120% 70% at 50% 50%, transparent 60%, rgba(0,30,10,.35)),
+    repeating-conic-gradient(#43a04f 0 25%, #3a9146 0 50%) 0 0 / 44px 44px;
+  border: 4px solid #0a1638;
+  box-shadow: inset 0 0 0 6px #9aa7cf, inset 0 0 0 9px #0a1638, inset 0 10px 22px rgba(0,0,0,.25), 0 6px 0 #050b20, 0 14px 30px rgba(0,0,0,.4);
+}
+/* dirt lanes from the princess towers to the bridges (lined up with the tower art, max 760px wide) */
+.field::before, .field::after {
+  content: ""; position: absolute; top: 60px; bottom: 60px; width: 32px; pointer-events: none;
+  background: linear-gradient(90deg, rgba(150,120,75,.5), rgba(200,170,120,.6) 50%, rgba(150,120,75,.5));
+  border-radius: 6px;
+}
+.field::before { left: calc(50% - 0.3167 * min(100% - 28px, 760px) - 16px); }
+.field::after { left: calc(50% + 0.3167 * min(100% - 28px, 760px) - 16px); }
+.field > * { position: relative; z-index: 1; }
+.field::before, .field::after { z-index: 0; }
+.field-towers { display: block; width: 100%; max-width: 760px; margin: 0 auto; height: auto; filter: drop-shadow(0 4px 0 rgba(0,0,0,.25)); }
+.field-towers.top { margin-bottom: 6px; }
+.field-towers.bottom { margin-top: 10px; }
+.river {
+  list-style: none; grid-column: 1 / -1; position: relative; height: 64px; margin: 10px -14px;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 22px, rgba(255,255,255,.22) 22px 36px, transparent 36px 58px) 0 40% / 58px 3px repeat-x,
+    repeating-linear-gradient(90deg, transparent 0 30px, rgba(255,255,255,.15) 30px 42px, transparent 42px 70px) 20px 72% / 70px 3px repeat-x,
+    linear-gradient(180deg, #2f7fe8, #4fb0ff 50%, #2f7fe8);
+  border-top: 4px solid #0a2a66; border-bottom: 4px solid #0a2a66;
+  box-shadow: 0 -5px 0 #8a7656, 0 5px 0 #8a7656, inset 0 6px 8px rgba(0,0,0,.2);
+  animation: river2 3s linear infinite;
+}
+@keyframes river2 { to { background-position: -58px 40%, -50px 72%, 0 0; } }
+.bridge { position: absolute; top: -12px; height: 88px; width: auto; transform: translateX(-50%); filter: drop-shadow(0 4px 0 rgba(0,0,0,.3)); }
+.bridge.l { left: calc(50% - 0.3167 * min(100% - 28px, 760px)); } .bridge.r { left: calc(50% + 0.3167 * min(100% - 28px, 760px)); }
+.field .group { position: relative; }
+.arena .podium { display: none; }
+@media (max-width: 640px) {
+  .field { padding: 8px 8px 10px; border-radius: 16px; }
+  .river { margin: 8px -8px; height: 52px; }
+  .bridge { height: 72px; top: -10px; }
+  .field::before, .field::after { top: 40px; bottom: 40px; width: 24px; margin-left: 4px; }
+}

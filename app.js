@@ -199,6 +199,17 @@
         el('div', { class: 'fame' }, nf.format(m.current.fame), el('small', {}, done ? '✓ geschafft' : `noch ${nf.format(min - m.current.fame)}`))
       ));
     });
+    // The river with its two bridges splits the field: before the "behind" group, otherwise in the middle.
+    if (rows.length > 4) {
+      let at = rows.findIndex((r) => r.classList.contains('g-behind'));
+      if (at <= 0) {
+        const cards = rows.filter((r) => r.classList.contains('row'));
+        at = rows.indexOf(cards[Math.ceil(cards.length / 2 / 2) * 2] || cards[0]);
+      }
+      rows.splice(at, 0, el('li', { class: 'river', 'aria-hidden': 'true' },
+        el('img', { class: 'bridge l', src: 'assets/bridge.svg', alt: '' }),
+        el('img', { class: 'bridge r', src: 'assets/bridge.svg', alt: '' })));
+    }
     $('week-board').replaceChildren(...(rows.length ? rows : [el('li', { class: 'empty frame' }, filter === 'open' ? 'Alle haben heute schon gespielt. 💪' : 'Keine Spieler gefunden.')]));
     observeReveal();
   }
