@@ -568,3 +568,4 @@ footer a { color: var(--muted); }
   .pips i { width: 10px; height: 13px; }
   .pitch .row { padding-left: 8px; gap: 8px; }
 }
+.race-pts small { display: block; font: 700 11px system-ui, sans-serif; color: #b9c7e8; text-shadow: none; white-space: nowrap; }

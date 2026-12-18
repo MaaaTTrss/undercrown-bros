@@ -104,8 +104,10 @@ export function memberStatus(memberWarnings, windowDays, now) {
   return { status: 'ok', until: null };
 }
 
+// Race standing = boat progress (fame). periodPoints are today's medals; they only
+// decide the order while nobody has progress yet (war day 1).
 function raceScore(c) {
-  return Math.max(c.fame || 0, c.periodPoints || 0);
+  return c.fame || 0;
 }
 
 export function buildState({ clan, members, current, history, settings, now = Date.now() }) {
@@ -154,9 +156,10 @@ export function buildState({ clan, members, current, history, settings, now = Da
       state: current.state, periodType: current.periodType, periodIndex: current.periodIndex,
       // Monday=0 … Sunday=6 within the war week; war days are Thu–Sun (1–4).
       warDay: current.periodType === 'training' ? 0 : Math.max(1, Math.min(4, (current.periodIndex % 7) - 2)),
-      // On war days the race standing is in periodPoints; fame stays 0 until the boat moves.
       fame: current.clan ? raceScore(current.clan) : 0,
-      ranking: (current.clans || []).map((c) => ({ tag: c.tag, name: c.name, fame: raceScore(c) })).sort((a, b) => b.fame - a.fame),
+      today: current.clan ? current.clan.periodPoints || 0 : 0,
+      ranking: (current.clans || []).map((c) => ({ tag: c.tag, name: c.name, fame: raceScore(c), today: c.periodPoints || 0 }))
+        .sort((a, b) => b.fame - a.fame || b.today - a.today),
     } : null,
     weeks: recentWeeks.map((w) => ({
       id: w.id, endedAt: w.endedAt, rank: w.rank, clanFame: w.clanFame,

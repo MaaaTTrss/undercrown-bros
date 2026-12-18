@@ -69,17 +69,21 @@
     $('day-track').replaceChildren(...DAYS.map((d, i) => el('span', {
       class: 'day' + (!training && i + 1 < cur.warDay ? ' past' : '') + (!training && i + 1 === cur.warDay ? ' now' : ''),
     }, d)));
-    const max = Math.max(1, ...cur.ranking.map((c) => c.fame));
+    // Before any boat has moved (war day 1) the order comes from today's medals.
+    const byProgress = cur.ranking.some((c) => c.fame > 0);
+    const val = (c) => (byProgress ? c.fame : c.today || 0);
+    const max = Math.max(1, ...cur.ranking.map(val));
     $('race-list').replaceChildren(...cur.ranking.map((c, i) => {
       const us = c.tag === state.clan.tag;
       // Boats sit on a river lane, the leader right before the finish flag.
-      const pos = 4 + (c.fame / max) * 84;
+      const pos = 4 + (val(c) / max) * 84;
       const boat = el('span', { class: 'lane-boat', style: `left:${pos.toFixed(1)}%` }, icon(us ? 'i-boat' : 'i-boat-blue'));
       return el('li', { class: 'race-row' + (us ? ' us' : '') },
         el('span', { class: 'medal m' + (i + 1) }, i + 1),
         el('span', { class: 'race-name' }, c.name),
         el('span', { class: 'lane' }, boat, el('span', { class: 'lane-finish' }, icon('i-finish'))),
-        el('span', { class: 'race-pts' }, nf.format(c.fame)));
+        el('span', { class: 'race-pts' }, nf.format(val(c)),
+          byProgress && !training ? el('small', {}, 'heute ' + nf.format(c.today || 0)) : ''));
     }));
   }
 
@@ -284,7 +288,38 @@
 
   function renderAll() {
     renderHero(); renderRace(); renderStats(); renderPodium(); renderHistory(); renderWeek(); renderStatus(); renderWarnings(); renderRules();
-    $('updated').textContent = 'Zuletzt aktualisiert: ' + dtf.format(new Date(state.updatedAt)) + ' Uhr';
+    $('updated').textContent = 'Zuletzt aktualisiert: ' + dtf.format(new Date(state.updatedAt)) + ' Uhr'
+      + (state.stale ? ' · Neuer Kriegstag hat begonnen, die neuen Punkte kommen mit dem nächsten Update.' : '');
+  }
+
+  // A new war day starts around 10:00 UTC (11:00 German winter time). If the data was
+  // fetched before that and the next update hasn't run yet, move the day forward here so
+  // the page never shows yesterday. Today's decks are then 0 for everyone (new day).
+  const RESET_UTC_HOUR = 10;
+  function resetsSince(fromIso, now) {
+    const from = new Date(fromIso);
+    let next = Date.UTC(from.getUTCFullYear(), from.getUTCMonth(), from.getUTCDate(), RESET_UTC_HOUR);
+    if (next <= from.getTime()) next += 864e5;
+    let n = 0;
+    while (next <= now) { n++; next += 864e5; }
+    return n;
+  }
+  function rollOver(data) {
+    const cur = data.current;
+    data.stale = false;
+    if (!cur || cur.periodType === 'training' || !data.updatedAt) return data;
+    const n = resetsSince(data.updatedAt, Date.now());
+    if (!n) return data;
+    data.stale = true;
+    if (cur.warDay + n > 4) {
+      cur.periodType = 'training'; cur.warDay = 0;
+    } else {
+      cur.warDay += n;
+    }
+    cur.today = 0;
+    (cur.ranking || []).forEach((c) => { c.today = 0; });
+    data.members.forEach((m) => { m.current.decksUsedToday = 0; });
+    return data;
   }
 
   async function load() {
@@ -293,7 +328,7 @@
         if (!r.ok) throw new Error(r.status);
         return r.json();
       });
-      state = data;
+      state = rollOver(data);
       $('notice').hidden = !data.demo;
       if (data.demo) $('notice').textContent = 'Vorschau mit Beispieldaten. Die echten Clandaten erscheinen, sobald der Clash-Royale-Schlüssel hinterlegt ist.';
       renderAll();

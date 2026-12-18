@@ -3,6 +3,7 @@ name: Clandaten aktualisieren
 on:
   schedule:
     - cron: '41 * * * *'   # jede Stunde (GitHub lässt geplante Läufe manchmal ausfallen)
+    - cron: '5,20 10 * * *' # kurz nach dem Kriegstag-Wechsel (ca. 11 Uhr deutscher Zeit)
   push:
     branches: [main]
   workflow_dispatch:
