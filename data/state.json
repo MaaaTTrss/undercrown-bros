@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:03:46.805Z",
+  "updatedAt": "2026-12-18T06:35:55.144Z",
   "settings": {
     "minFame": 1500,
     "windowDays": 21,
@@ -12,7 +12,7 @@
     "clanScore": 138064,
     "clanWarTrophies": 3825,
     "requiredTrophies": 10000,
-    "donationsPerWeek": 5380,
+    "donationsPerWeek": 5434,
     "members": 50,
     "location": "Germany"
   },
@@ -21,12 +21,12 @@
     "periodType": "warDay",
     "periodIndex": 10,
     "warDay": 1,
-    "fame": 29400,
+    "fame": 29700,
     "ranking": [
       {
         "tag": "#C2C2V8C",
         "name": "UndercrownBros.",
-        "fame": 29400
+        "fame": 29700
       },
       {
         "tag": "#88Y8LLY2",
@@ -41,7 +41,7 @@
       {
         "tag": "#20JC80UJ",
         "name": "Neo_тащер",
-        "fame": 22950
+        "fame": 24250
       },
       {
         "tag": "#QUPQYQVG",
@@ -123,7 +123,7 @@
       "role": "elder",
       "trophies": 14000,
       "expLevel": 0,
-      "lastSeen": "2026-12-18T06:01:28.000Z",
+      "lastSeen": "2026-12-18T06:33:55.000Z",
       "donations": 41,
       "status": "ok",
       "warnedUntil": null,
@@ -174,6 +174,65 @@
         "fame": 800,
         "decksUsed": 4,
         "decksUsedToday": 4
+      }
+    },
+    {
+      "tag": "#PLUGRGL9P",
+      "name": "Fexa",
+      "role": "member",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2026-12-18T06:24:38.000Z",
+      "donations": 112,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 1200,
+          "decksUsed": 8,
+          "ok": false
+        },
+        {
+          "fame": 1800,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 1400,
+          "decksUsed": 11,
+          "ok": false
+        },
+        {
+          "fame": 1700,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 800,
+          "decksUsed": 7,
+          "ok": false
+        },
+        {
+          "fame": 1400,
+          "decksUsed": 9,
+          "ok": false
+        },
+        {
+          "fame": 1400,
+          "decksUsed": 9,
+          "ok": false
+        },
+        {
+          "fame": 1500,
+          "decksUsed": 12,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 400,
+        "decksUsed": 3,
+        "decksUsedToday": 3
       }
     },
     {
@@ -1295,65 +1354,6 @@
         "fame": 800,
         "decksUsed": 4,
         "decksUsedToday": 4
-      }
-    },
-    {
-      "tag": "#PLUGRGL9P",
-      "name": "Fexa",
-      "role": "member",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2026-12-17T18:40:55.000Z",
-      "donations": 92,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 1200,
-          "decksUsed": 8,
-          "ok": false
-        },
-        {
-          "fame": 1800,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 1400,
-          "decksUsed": 11,
-          "ok": false
-        },
-        {
-          "fame": 1700,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 800,
-          "decksUsed": 7,
-          "ok": false
-        },
-        {
-          "fame": 1400,
-          "decksUsed": 9,
-          "ok": false
-        },
-        {
-          "fame": 1400,
-          "decksUsed": 9,
-          "ok": false
-        },
-        {
-          "fame": 1500,
-          "decksUsed": 12,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 100,
-        "decksUsed": 1,
-        "decksUsedToday": 1
       }
     },
     {
@@ -2896,8 +2896,8 @@
       "role": "member",
       "trophies": 9743,
       "expLevel": 0,
-      "lastSeen": "2026-12-17T16:52:18.000Z",
-      "donations": 136,
+      "lastSeen": "2026-12-18T06:18:59.000Z",
+      "donations": 170,
       "status": "ok",
       "warnedUntil": null,
       "warnings": [],
