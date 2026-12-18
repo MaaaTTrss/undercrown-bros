@@ -288,7 +288,7 @@
 
   function renderAll() {
     renderHero(); renderRace(); renderStats(); renderPodium(); renderHistory(); renderWeek(); renderStatus(); renderWarnings(); renderRules();
-    $('updated').textContent = 'Zuletzt aktualisiert: ' + dtf.format(new Date(state.updatedAt)) + ' Uhr'
+    $('updated').textContent = (state.live ? 'Live · Stand: ' : 'Zuletzt aktualisiert: ') + dtf.format(new Date(state.updatedAt)) + ' Uhr'
       + (state.stale ? ' · Neuer Kriegstag hat begonnen, die neuen Punkte kommen mit dem nächsten Update.' : '');
   }
 
@@ -322,12 +322,42 @@
     return data;
   }
 
+  // Live-Daten: Die Adresse des Cloudflare-Helfers (Ordner worker/). Ist sie gesetzt, holt die
+  // Seite die Punkte bei jedem Öffnen frisch von Clash Royale und rechnet sie hier im Browser
+  // mit derselben Logik aus wie das stündliche Update (scripts/compute.mjs). Klappt das nicht,
+  // nimmt sie wie bisher die gespeicherte Datei data/state.json.
+  const LIVE_URL = '';
+  let compute = null;
+  const getJson = (url) => fetch(url, { cache: 'no-store' }).then((r) => {
+    if (!r.ok) throw new Error(url + ' ' + r.status);
+    return r.json();
+  });
+  async function loadLive() {
+    compute = compute || await import('./scripts/compute.mjs');
+    const t = '?t=' + Date.now();
+    const [raw, settings, history] = await Promise.all([
+      fetch(LIVE_URL).then((r) => r.json()),
+      getJson('settings.json' + t),
+      getJson('data/history.json' + t).catch(() => ({ weeks: {} })),
+    ]);
+    if (raw.error || !raw.clan) throw new Error(raw.error || 'keine Live-Daten');
+    // Ein gerade beendeter Krieg zählt sofort, auch wenn das stündliche Update ihn noch nicht gespeichert hat.
+    const merged = compute.mergeLog(history, raw.log, settings.clanTag, settings).history;
+    const data = compute.buildState({
+      clan: raw.clan, members: raw.members, current: raw.current, history: merged, settings,
+      now: Date.parse(raw.fetchedAt) || Date.now(),
+    });
+    data.live = true;
+    return data;
+  }
+
   async function load() {
     try {
-      const data = window.__DEMO_STATE__ || await fetch('data/state.json?t=' + Date.now(), { cache: 'no-store' }).then((r) => {
-        if (!r.ok) throw new Error(r.status);
-        return r.json();
-      });
+      let data = window.__DEMO_STATE__;
+      if (!data && LIVE_URL) {
+        try { data = await loadLive(); } catch (e) { console.warn('Live-Daten nicht verfügbar:', e); }
+      }
+      data = data || await getJson('data/state.json?t=' + Date.now());
       state = rollOver(data);
       $('notice').hidden = !data.demo;
       if (data.demo) $('notice').textContent = 'Vorschau mit Beispieldaten. Die echten Clandaten erscheinen, sobald der Clash-Royale-Schlüssel hinterlegt ist.';
@@ -366,5 +396,7 @@
   $('copy-chat').addEventListener('click', copyChat);
 
   load();
-  setInterval(load, 5 * 60 * 1000);
+  // Mit Live-Daten jede Minute neu laden, sonst alle 5 Minuten. Nur wenn die Seite sichtbar ist.
+  setInterval(() => { if (!document.hidden) load(); }, (LIVE_URL ? 1 : 5) * 60 * 1000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && state && Date.now() - Date.parse(state.updatedAt) > 60 * 1000) load(); });
 })();
