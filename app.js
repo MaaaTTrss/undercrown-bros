@@ -255,7 +255,7 @@
         rule('i-scroll', 'Mahnung', 'Wer nach dem Ende der Kriegswoche (Montag) darunter liegt, bekommt automatisch eine ', el('strong', {}, 'Mahnung'), '. Der laufende Krieg wird erst bewertet, wenn er vorbei ist.'),
         rule('i-swords', 'Raus', `Kommt innerhalb von ${wk} Wochen eine zweite Mahnung dazu, ist man `, el('strong', {}, 'raus'), '. Keine Ausnahmen.'),
         rule('i-shield', 'Neustart', `Eine Mahnung verfällt nach ${wk} Wochen ohne neue Mahnung.`)),
-      el('p', { class: 'rules-note' }, 'Die Daten kommen direkt aus Clash Royale und werden jede Stunde aktualisiert.',
+      el('p', { class: 'rules-note' }, 'Die Daten kommen direkt aus Clash Royale und werden jede halbe Stunde aktualisiert.',
         s.countFrom ? ` Mahnungen zählen für Kriege ab dem ${df.format(new Date(s.countFrom))}.` : ''));
   }
 
