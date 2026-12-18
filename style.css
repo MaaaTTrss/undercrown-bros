@@ -494,7 +494,7 @@ footer a { color: var(--muted); }
 
 /* ===== Battle field for the player list ===== */
 .podium { margin: 18px 0 0; }
-.field {
+.pitch {
   position: relative; margin-top: 4px; padding: 10px 14px 12px; border-radius: 20px;
   background:
     radial-gradient(120% 70% at 50% 50%, transparent 60%, rgba(0,30,10,.35)),
@@ -503,18 +503,15 @@ footer a { color: var(--muted); }
   box-shadow: inset 0 0 0 6px #9aa7cf, inset 0 0 0 9px #0a1638, inset 0 10px 22px rgba(0,0,0,.25), 0 6px 0 #050b20, 0 14px 30px rgba(0,0,0,.4);
 }
 /* dirt lanes from the princess towers to the bridges (lined up with the tower art, max 760px wide) */
-.field::before, .field::after {
+.pitch::before, .pitch::after {
   content: ""; position: absolute; top: 60px; bottom: 60px; width: 32px; pointer-events: none;
   background: linear-gradient(90deg, rgba(150,120,75,.5), rgba(200,170,120,.6) 50%, rgba(150,120,75,.5));
   border-radius: 6px;
 }
-.field::before { left: calc(50% - 0.3167 * min(100% - 28px, 760px) - 16px); }
-.field::after { left: calc(50% + 0.3167 * min(100% - 28px, 760px) - 16px); }
-.field > * { position: relative; z-index: 1; }
-.field::before, .field::after { z-index: 0; }
-.field-towers { display: block; width: 100%; max-width: 760px; margin: 0 auto; height: auto; filter: drop-shadow(0 4px 0 rgba(0,0,0,.25)); }
-.field-towers.top { margin-bottom: 6px; }
-.field-towers.bottom { margin-top: 10px; }
+.pitch::before { left: calc(50% - 0.3167 * min(100% - 28px, 760px) - 16px); }
+.pitch::after { left: calc(50% + 0.3167 * min(100% - 28px, 760px) - 16px); }
+.pitch > * { position: relative; z-index: 1; }
+.pitch::before, .pitch::after { z-index: 0; }
 .river {
   list-style: none; grid-column: 1 / -1; position: relative; height: 64px; margin: 10px -14px;
   background:
@@ -528,11 +525,69 @@ footer a { color: var(--muted); }
 @keyframes river2 { to { background-position: -58px 40%, -50px 72%, 0 0; } }
 .bridge { position: absolute; top: -12px; height: 88px; width: auto; transform: translateX(-50%); filter: drop-shadow(0 4px 0 rgba(0,0,0,.3)); }
 .bridge.l { left: calc(50% - 0.3167 * min(100% - 28px, 760px)); } .bridge.r { left: calc(50% + 0.3167 * min(100% - 28px, 760px)); }
-.field .group { position: relative; }
+.pitch .group { position: relative; }
 .arena .podium { display: none; }
 @media (max-width: 640px) {
-  .field { padding: 8px 8px 10px; border-radius: 16px; }
+  .pitch { padding: 8px 8px 10px; border-radius: 16px; }
   .river { margin: 8px -8px; height: 52px; }
   .bridge { height: 72px; top: -10px; }
-  .field::before, .field::after { top: 40px; bottom: 40px; width: 24px; margin-left: 4px; }
+  .pitch::before, .pitch::after { top: 40px; bottom: 40px; width: 24px; margin-left: 4px; }
+}
+
+/* ===== Field 2.0: gold trim, torches, guards, troops beside the field ===== */
+.pitch { box-shadow: inset 0 0 0 6px #9aa7cf, inset 0 0 0 9px #0a1638, inset 0 0 0 12px rgba(255,214,90,.75), inset 0 0 0 14px #0a1638, inset 0 14px 26px rgba(0,0,0,.25), 0 6px 0 #050b20, 0 14px 30px rgba(0,0,0,.4); padding: 16px 20px 18px; }
+.towers-row { position: relative; max-width: 760px; margin: 0 auto; }
+.towers-row.top { margin-bottom: 8px; }
+.towers-row.bottom { margin-top: 12px; }
+.field-towers { display: block; width: 100%; height: auto; filter: drop-shadow(0 4px 0 rgba(0,0,0,.25)); }
+.guard { position: absolute; bottom: 3%; width: 9%; height: auto; filter: drop-shadow(0 3px 0 rgba(0,0,0,.25)); }
+.guard.g1 { left: 27.6%; } .guard.g2 { left: 63.4%; }
+.flip { transform: scaleX(-1); }
+.torch { position: absolute; width: 26px; height: auto; z-index: 3 !important; filter: drop-shadow(0 3px 0 rgba(0,0,0,.35)); }
+.torch.tl { left: -10px; top: -30px; } .torch.tr { right: -10px; top: -30px; }
+.torch.bl { left: -10px; bottom: -14px; } .torch.br { right: -10px; bottom: -14px; }
+.on-bridge { position: absolute; bottom: 6px; width: 54px; height: auto; transform: translateX(-50%); filter: drop-shadow(0 3px 0 rgba(0,0,0,.3)); }
+.on-bridge.flip { transform: translateX(-50%) scaleX(-1); }
+.on-bridge.l { left: calc(50% - 0.3167 * min(100% - 28px, 760px)); }
+.on-bridge.r { left: calc(50% + 0.3167 * min(100% - 28px, 760px)); }
+.river { margin: 18px -20px; }
+.pitch::before { left: calc(50% - 0.3167 * min(100% - 40px, 760px) - 16px); }
+.pitch::after { left: calc(50% + 0.3167 * min(100% - 40px, 760px) - 16px); }
+.bridge.l, .on-bridge.l { left: calc(50% - 0.3167 * min(100% - 40px, 760px)); }
+.bridge.r, .on-bridge.r { left: calc(50% + 0.3167 * min(100% - 40px, 760px)); }
+
+/* Troops beside the field, walking along while you scroll (wide screens only) */
+.side { display: none; }
+@media (min-width: 1280px) {
+  .field-wrap {
+    display: grid; grid-template-columns: 150px minmax(0, 1fr) 150px; gap: 18px;
+    width: min(1340px, 100vw - 40px); margin-left: calc(50% - min(1340px, 100vw - 40px) / 2);
+  }
+  .side { display: block; position: relative; }
+  .squad { position: sticky; top: 90px; display: flex; flex-direction: column; align-items: center; gap: 14px; padding-top: 40px; }
+  .squad img { width: 130px; height: auto; filter: drop-shadow(0 6px 0 rgba(0,0,0,.3)); }
+  .squad img:nth-child(2) { animation-delay: -.6s; }
+  .side.right .squad img { transform: scaleX(-1); }
+  .squad::before {
+    content: ""; position: absolute; inset: 20px 0 -10px; z-index: -1; border-radius: 20px;
+    background: radial-gradient(70% 50% at 50% 50%, rgba(255,214,90,.14), transparent 70%);
+  }
+}
+@media (max-width: 640px) {
+  .pitch { padding: 12px 10px 14px; }
+  .river { margin: 12px -10px; }
+  .on-bridge { width: 40px; }
+  .torch { width: 20px; }
+  .torch.tl, .torch.tr { top: -24px; }
+  .pitch::before { left: calc(50% - 0.3167 * min(100% - 20px, 760px) - 12px); }
+  .pitch::after { left: calc(50% + 0.3167 * min(100% - 20px, 760px) - 12px); }
+  .bridge.l, .on-bridge.l { left: calc(50% - 0.3167 * min(100% - 20px, 760px)); }
+  .bridge.r, .on-bridge.r { left: calc(50% + 0.3167 * min(100% - 20px, 760px)); }
+}
+
+@media (max-width: 640px) {
+  .sub .long { display: none; }
+  .sub { gap: 8px; flex-wrap: nowrap; }
+  .pips i { width: 10px; height: 13px; }
+  .pitch .row { padding-left: 8px; gap: 8px; }
 }

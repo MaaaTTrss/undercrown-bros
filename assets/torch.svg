@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 90">
+  <!-- Original artwork: wall torch -->
+  <defs>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd54a" stop-opacity=".7"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4b0"/><stop offset=".5" stop-color="#ffb020"/><stop offset="1" stop-color="#e8323a"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c47a36"/><stop offset="1" stop-color="#7a3e14"/></linearGradient>
+  </defs>
+  <style>
+    .fl { transform-origin: 20px 40px; animation: fl .5s ease-in-out infinite alternate; }
+    .gl { animation: gl .7s ease-in-out infinite alternate; }
+    @keyframes fl { to { transform: scale(.88, 1.1) skewX(4deg); } }
+    @keyframes gl { to { opacity: .6; } }
+    @media (prefers-reduced-motion: reduce) { .fl, .gl { animation: none; } }
+  </style>
+  <circle class="gl" cx="20" cy="26" r="20" fill="url(#glow)"/>
+  <path class="fl" d="M20 4 Q32 20 28 32 Q26 40 20 40 Q12 40 12 32 Q10 22 20 4 Z" fill="url(#f)" stroke="#7a1a10" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M10 40 H30 L26 52 H14 Z" fill="#6c79a0" stroke="#0a1638" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="15" y="50" width="10" height="36" rx="3" fill="url(#w)" stroke="#0a1638" stroke-width="3"/>
+</svg>

@@ -195,20 +195,23 @@
           el('div', { class: 'bar' + (done ? ' done' : '') }, el('i', { style: `width:${pct.toFixed(1)}%` })),
           el('div', { class: 'sub' },
             training ? '' : pips(m.current.decksUsedToday || 0),
-            el('span', {}, `${m.current.decksUsed}/${DECKS_PER_WEEK} Decks diese Woche`))),
+            el('span', {}, `${m.current.decksUsed}/${DECKS_PER_WEEK} Decks`, el('span', { class: 'long' }, ' diese Woche')))),
         el('div', { class: 'fame' }, nf.format(m.current.fame), el('small', {}, done ? '✓ geschafft' : `noch ${nf.format(min - m.current.fame)}`))
       ));
     });
-    // The river with its two bridges splits the field: before the "behind" group, otherwise in the middle.
-    if (rows.length > 4) {
-      let at = rows.findIndex((r) => r.classList.contains('g-behind'));
-      if (at <= 0) {
-        const cards = rows.filter((r) => r.classList.contains('row'));
-        at = rows.indexOf(cards[Math.ceil(cards.length / 2 / 2) * 2] || cards[0]);
-      }
-      rows.splice(at, 0, el('li', { class: 'river', 'aria-hidden': 'true' },
+    // The river with its two bridges runs through the middle of the field, like in the game.
+    const cards = rows.filter((r) => r.classList.contains('row'));
+    if (cards.length > 3) {
+      // keep pairs together in the two-column layout: split after an even number of cards
+      const half = Math.ceil(cards.length / 4) * 2;
+      const at = rows.indexOf(cards[Math.min(half, cards.length - 1)]);
+      // if a group header sits right before that card, put the river above the header
+      const pos = at > 0 && rows[at - 1].classList.contains('group') ? at - 1 : at;
+      rows.splice(pos, 0, el('li', { class: 'river', 'aria-hidden': 'true' },
         el('img', { class: 'bridge l', src: 'assets/bridge.svg', alt: '' }),
-        el('img', { class: 'bridge r', src: 'assets/bridge.svg', alt: '' })));
+        el('img', { class: 'bridge r', src: 'assets/bridge.svg', alt: '' }),
+        el('img', { class: 'on-bridge l', src: 'assets/troop-knight-blue.svg', alt: '' }),
+        el('img', { class: 'on-bridge r flip', src: 'assets/troop-knight-red.svg', alt: '' })));
     }
     $('week-board').replaceChildren(...(rows.length ? rows : [el('li', { class: 'empty frame' }, filter === 'open' ? 'Alle haben heute schon gespielt. 💪' : 'Keine Spieler gefunden.')]));
     observeReveal();
