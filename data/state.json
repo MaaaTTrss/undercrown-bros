@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:13:29.045Z",
+  "updatedAt": "2026-12-20T15:38:15.985Z",
   "settings": {
     "minFame": 1500,
     "windowDays": 21,
@@ -22,25 +22,25 @@
     "periodIndex": 13,
     "warDay": 4,
     "fame": 7787,
-    "today": 18900,
+    "today": 19500,
     "ranking": [
       {
         "tag": "#20JC80UJ",
         "name": "Neo_тащер",
         "fame": 8705,
-        "today": 12800
+        "today": 13800
       },
       {
         "tag": "#C2C2V8C",
         "name": "UndercrownBros.",
         "fame": 7787,
-        "today": 18900
+        "today": 19500
       },
       {
         "tag": "#VCJPVL",
         "name": "Ace of Goblins",
         "fame": 4187,
-        "today": 6650
+        "today": 8450
       },
       {
         "tag": "#88Y8LLY2",
@@ -52,7 +52,7 @@
         "tag": "#QUPQYQVG",
         "name": "CLASH BRASIL",
         "fame": 2505,
-        "today": 8600
+        "today": 9200
       }
     ]
   },
@@ -123,6 +123,65 @@
     }
   ],
   "members": [
+    {
+      "tag": "#R8QYG2PC8",
+      "name": "Samu-Lee Bang",
+      "role": "elder",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2026-12-20T15:21:18.000Z",
+      "donations": 190,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 2500,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 2100,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 2700,
+          "decksUsed": 14,
+          "ok": true
+        },
+        {
+          "fame": 2500,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2400,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2750,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 3000,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2750,
+          "decksUsed": 16,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 2600,
+        "decksUsed": 15,
+        "decksUsedToday": 3
+      }
+    },
     {
       "tag": "#RJ9Q0Y9Y8",
       "name": "zDani",
@@ -1948,65 +2007,6 @@
       ],
       "current": {
         "fame": 2600,
-        "decksUsed": 12,
-        "decksUsedToday": 0
-      }
-    },
-    {
-      "tag": "#R8QYG2PC8",
-      "name": "Samu-Lee Bang",
-      "role": "elder",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2026-12-19T13:26:25.000Z",
-      "donations": 190,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 2500,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 2100,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 2700,
-          "decksUsed": 14,
-          "ok": true
-        },
-        {
-          "fame": 2500,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2400,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2750,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 3000,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2750,
-          "decksUsed": 16,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 2000,
         "decksUsed": 12,
         "decksUsedToday": 0
       }
