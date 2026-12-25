@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:30:56.545Z",
+  "updatedAt": "2026-12-25T17:11:23.821Z",
   "settings": {
     "minFame": 1500,
     "windowDays": 21,
@@ -12,7 +12,7 @@
     "clanScore": 138164,
     "clanWarTrophies": 3835,
     "requiredTrophies": 10000,
-    "donationsPerWeek": 6090,
+    "donationsPerWeek": 6320,
     "members": 50,
     "location": "Germany"
   },
@@ -22,37 +22,37 @@
     "periodIndex": 18,
     "warDay": 2,
     "fame": 3435,
-    "today": 15200,
+    "today": 18750,
     "ranking": [
       {
         "tag": "#C2C2V8C",
         "name": "UndercrownBros.",
         "fame": 3435,
-        "today": 15200
+        "today": 18750
       },
       {
         "tag": "#20JC80UJ",
         "name": "Neo_тащер",
         "fame": 2235,
-        "today": 11250
+        "today": 12050
       },
       {
         "tag": "#VCJPVL",
         "name": "Ace of Goblins",
         "fame": 1435,
-        "today": 8350
+        "today": 8550
       },
       {
         "tag": "#QUPQYQVG",
         "name": "CLASH BRASIL",
         "fame": 1035,
-        "today": 6300
+        "today": 7350
       },
       {
         "tag": "#88Y8LLY2",
         "name": "Ultimate Tower",
         "fame": 835,
-        "today": 10100
+        "today": 10300
       }
     ]
   },
@@ -124,13 +124,249 @@
   ],
   "members": [
     {
+      "tag": "#2YYYV9CRL",
+      "name": "Basti 1",
+      "role": "elder",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2026-12-25T16:59:09.000Z",
+      "donations": 234,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 1700,
+          "decksUsed": 9,
+          "ok": true
+        },
+        {
+          "fame": 2300,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 2500,
+          "decksUsed": 11,
+          "ok": true
+        },
+        {
+          "fame": 2200,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 2100,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 2100,
+          "decksUsed": 13,
+          "ok": true
+        },
+        {
+          "fame": 1650,
+          "decksUsed": 9,
+          "ok": true
+        },
+        {
+          "fame": 1600,
+          "decksUsed": 12,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 1450,
+        "decksUsed": 8,
+        "decksUsedToday": 4
+      }
+    },
+    {
+      "tag": "#2YGP0UPLQ",
+      "name": "DerMeister",
+      "role": "elder",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2026-12-25T16:57:34.000Z",
+      "donations": 86,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 2700,
+          "decksUsed": 15,
+          "ok": true
+        },
+        {
+          "fame": 2375,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2600,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2150,
+          "decksUsed": 13,
+          "ok": true
+        },
+        {
+          "fame": 2500,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 1300,
+          "decksUsed": 11,
+          "ok": false
+        },
+        {
+          "fame": 2700,
+          "decksUsed": 15,
+          "ok": true
+        },
+        {
+          "fame": 2600,
+          "decksUsed": 16,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 1300,
+        "decksUsed": 7,
+        "decksUsedToday": 3
+      }
+    },
+    {
+      "tag": "#YCP8Y90G9",
+      "name": "Amigo",
+      "role": "elder",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2026-12-25T16:47:56.000Z",
+      "donations": 242,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 2250,
+          "decksUsed": 14,
+          "ok": true
+        },
+        {
+          "fame": 1650,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 2100,
+          "decksUsed": 13,
+          "ok": true
+        },
+        {
+          "fame": 1400,
+          "decksUsed": 8,
+          "ok": false
+        },
+        {
+          "fame": 2600,
+          "decksUsed": 14,
+          "ok": true
+        },
+        {
+          "fame": 1300,
+          "decksUsed": 8,
+          "ok": false
+        },
+        {
+          "fame": 2000,
+          "decksUsed": 13,
+          "ok": true
+        },
+        {
+          "fame": 1525,
+          "decksUsed": 12,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 1600,
+        "decksUsed": 8,
+        "decksUsedToday": 4
+      }
+    },
+    {
+      "tag": "#PLU2QVPGC",
+      "name": "Dennis_Blkn",
+      "role": "member",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2026-12-25T16:43:02.000Z",
+      "donations": 226,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 2300,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2800,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 700,
+          "decksUsed": 5,
+          "ok": false
+        },
+        {
+          "fame": 1300,
+          "decksUsed": 9,
+          "ok": false
+        },
+        {
+          "fame": 2200,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 1700,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 1500,
+          "decksUsed": 11,
+          "ok": true
+        },
+        {
+          "fame": 2000,
+          "decksUsed": 12,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 700,
+        "decksUsed": 4,
+        "decksUsedToday": 0
+      }
+    },
+    {
       "tag": "#20L8PVGPRU",
       "name": "Arclight",
       "role": "elder",
       "trophies": 14000,
       "expLevel": 0,
-      "lastSeen": "2026-12-25T16:30:15.000Z",
-      "donations": 176,
+      "lastSeen": "2026-12-25T16:37:57.000Z",
+      "donations": 212,
       "status": "ok",
       "warnedUntil": null,
       "warnings": [],
@@ -177,9 +413,186 @@
         }
       ],
       "current": {
-        "fame": 800,
-        "decksUsed": 4,
-        "decksUsedToday": 0
+        "fame": 1700,
+        "decksUsed": 8,
+        "decksUsedToday": 4
+      }
+    },
+    {
+      "tag": "#CJ0JR9CY",
+      "name": "Dybala",
+      "role": "member",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2026-12-25T16:36:16.000Z",
+      "donations": 406,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 2750,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2450,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2450,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 3100,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2300,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2350,
+          "decksUsed": 15,
+          "ok": true
+        },
+        {
+          "fame": 2900,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2900,
+          "decksUsed": 16,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 500,
+        "decksUsed": 3,
+        "decksUsedToday": 3
+      }
+    },
+    {
+      "tag": "#RJ9Q0Y9Y8",
+      "name": "zDani",
+      "role": "elder",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2026-12-25T16:32:39.000Z",
+      "donations": 66,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 2900,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 1950,
+          "decksUsed": 15,
+          "ok": true
+        },
+        {
+          "fame": 2600,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2200,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 2500,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 1850,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 2700,
+          "decksUsed": 15,
+          "ok": true
+        },
+        {
+          "fame": 2850,
+          "decksUsed": 16,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 1200,
+        "decksUsed": 8,
+        "decksUsedToday": 4
+      }
+    },
+    {
+      "tag": "#YGLVC0C2",
+      "name": "Senf",
+      "role": "elder",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2026-12-25T16:30:37.000Z",
+      "donations": 84,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 2900,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2800,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2750,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2750,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2450,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2600,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 3300,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2900,
+          "decksUsed": 16,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 1450,
+        "decksUsed": 8,
+        "decksUsedToday": 4
       }
     },
     {
@@ -188,8 +601,8 @@
       "role": "member",
       "trophies": 14000,
       "expLevel": 0,
-      "lastSeen": "2026-12-25T16:27:55.000Z",
-      "donations": 280,
+      "lastSeen": "2026-12-25T16:30:36.000Z",
+      "donations": 290,
       "status": "ok",
       "warnedUntil": null,
       "warnings": [],
@@ -357,124 +770,6 @@
         "fame": 900,
         "decksUsed": 8,
         "decksUsedToday": 4
-      }
-    },
-    {
-      "tag": "#RJ9Q0Y9Y8",
-      "name": "zDani",
-      "role": "elder",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2026-12-25T16:14:25.000Z",
-      "donations": 66,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 2900,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 1950,
-          "decksUsed": 15,
-          "ok": true
-        },
-        {
-          "fame": 2600,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2200,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 2500,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 1850,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 2700,
-          "decksUsed": 15,
-          "ok": true
-        },
-        {
-          "fame": 2850,
-          "decksUsed": 16,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 1200,
-        "decksUsed": 8,
-        "decksUsedToday": 4
-      }
-    },
-    {
-      "tag": "#YGLVC0C2",
-      "name": "Senf",
-      "role": "elder",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2026-12-25T16:09:29.000Z",
-      "donations": 84,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 2900,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2800,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2750,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2750,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2450,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2600,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 3300,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2900,
-          "decksUsed": 16,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 800,
-        "decksUsed": 4,
-        "decksUsedToday": 0
       }
     },
     {
@@ -773,65 +1068,6 @@
       }
     },
     {
-      "tag": "#CJ0JR9CY",
-      "name": "Dybala",
-      "role": "member",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2026-12-25T14:54:21.000Z",
-      "donations": 388,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 2750,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2450,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2450,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 3100,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2300,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2350,
-          "decksUsed": 15,
-          "ok": true
-        },
-        {
-          "fame": 2900,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2900,
-          "decksUsed": 16,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 500,
-        "decksUsed": 3,
-        "decksUsedToday": 3
-      }
-    },
-    {
       "tag": "#9L22J8",
       "name": "100%FAKE",
       "role": "member",
@@ -888,65 +1124,6 @@
         "fame": 800,
         "decksUsed": 4,
         "decksUsedToday": 0
-      }
-    },
-    {
-      "tag": "#2YYYV9CRL",
-      "name": "Basti 1",
-      "role": "elder",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2026-12-25T13:56:12.000Z",
-      "donations": 216,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 1700,
-          "decksUsed": 9,
-          "ok": true
-        },
-        {
-          "fame": 2300,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 2500,
-          "decksUsed": 11,
-          "ok": true
-        },
-        {
-          "fame": 2200,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 2100,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 2100,
-          "decksUsed": 13,
-          "ok": true
-        },
-        {
-          "fame": 1650,
-          "decksUsed": 9,
-          "ok": true
-        },
-        {
-          "fame": 1600,
-          "decksUsed": 12,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 1250,
-        "decksUsed": 7,
-        "decksUsedToday": 3
       }
     },
     {
@@ -1124,65 +1301,6 @@
         "fame": 600,
         "decksUsed": 5,
         "decksUsedToday": 1
-      }
-    },
-    {
-      "tag": "#YCP8Y90G9",
-      "name": "Amigo",
-      "role": "elder",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2026-12-25T12:55:10.000Z",
-      "donations": 226,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 2250,
-          "decksUsed": 14,
-          "ok": true
-        },
-        {
-          "fame": 1650,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 2100,
-          "decksUsed": 13,
-          "ok": true
-        },
-        {
-          "fame": 1400,
-          "decksUsed": 8,
-          "ok": false
-        },
-        {
-          "fame": 2600,
-          "decksUsed": 14,
-          "ok": true
-        },
-        {
-          "fame": 1300,
-          "decksUsed": 8,
-          "ok": false
-        },
-        {
-          "fame": 2000,
-          "decksUsed": 13,
-          "ok": true
-        },
-        {
-          "fame": 1525,
-          "decksUsed": 12,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 1600,
-        "decksUsed": 8,
-        "decksUsedToday": 4
       }
     },
     {
@@ -1537,65 +1655,6 @@
         "fame": 700,
         "decksUsed": 4,
         "decksUsedToday": 0
-      }
-    },
-    {
-      "tag": "#2YGP0UPLQ",
-      "name": "DerMeister",
-      "role": "elder",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2026-12-25T10:28:12.000Z",
-      "donations": 70,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 2700,
-          "decksUsed": 15,
-          "ok": true
-        },
-        {
-          "fame": 2375,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2600,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2150,
-          "decksUsed": 13,
-          "ok": true
-        },
-        {
-          "fame": 2500,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 1300,
-          "decksUsed": 11,
-          "ok": false
-        },
-        {
-          "fame": 2700,
-          "decksUsed": 15,
-          "ok": true
-        },
-        {
-          "fame": 2600,
-          "decksUsed": 16,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 900,
-        "decksUsed": 5,
-        "decksUsedToday": 1
       }
     },
     {
@@ -2012,71 +2071,12 @@
       }
     },
     {
-      "tag": "#PLU2QVPGC",
-      "name": "Dennis_Blkn",
-      "role": "member",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2026-12-24T12:28:12.000Z",
-      "donations": 198,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 2300,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2800,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 700,
-          "decksUsed": 5,
-          "ok": false
-        },
-        {
-          "fame": 1300,
-          "decksUsed": 9,
-          "ok": false
-        },
-        {
-          "fame": 2200,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 1700,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 1500,
-          "decksUsed": 11,
-          "ok": true
-        },
-        {
-          "fame": 2000,
-          "decksUsed": 12,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 700,
-        "decksUsed": 4,
-        "decksUsedToday": 0
-      }
-    },
-    {
       "tag": "#V0LQ02LPU",
       "name": "kana",
       "role": "member",
       "trophies": 13803,
       "expLevel": 0,
-      "lastSeen": "2026-12-24T14:39:22.000Z",
+      "lastSeen": "2026-12-25T16:49:51.000Z",
       "donations": 80,
       "status": "ok",
       "warnedUntil": null,
@@ -2124,9 +2124,9 @@
         }
       ],
       "current": {
-        "fame": 550,
-        "decksUsed": 4,
-        "decksUsedToday": 0
+        "fame": 1250,
+        "decksUsed": 7,
+        "decksUsedToday": 3
       }
     },
     {
@@ -2312,8 +2312,8 @@
       "role": "member",
       "trophies": 13115,
       "expLevel": 0,
-      "lastSeen": "2026-12-24T13:08:07.000Z",
-      "donations": 46,
+      "lastSeen": "2026-12-25T16:54:00.000Z",
+      "donations": 100,
       "status": "ok",
       "warnedUntil": null,
       "warnings": [],
@@ -2360,9 +2360,9 @@
         }
       ],
       "current": {
-        "fame": 700,
-        "decksUsed": 4,
-        "decksUsedToday": 0
+        "fame": 1400,
+        "decksUsed": 8,
+        "decksUsedToday": 4
       }
     },
     {
@@ -2430,7 +2430,7 @@
       "role": "elder",
       "trophies": 12500,
       "expLevel": 0,
-      "lastSeen": "2026-12-25T14:56:25.000Z",
+      "lastSeen": "2026-12-25T17:06:34.000Z",
       "donations": 0,
       "status": "ok",
       "warnedUntil": null,
@@ -2843,8 +2843,8 @@
       "role": "member",
       "trophies": 10563,
       "expLevel": 0,
-      "lastSeen": "2026-12-25T09:23:46.000Z",
-      "donations": 234,
+      "lastSeen": "2026-12-25T16:55:24.000Z",
+      "donations": 278,
       "status": "ok",
       "warnedUntil": null,
       "warnings": [],
