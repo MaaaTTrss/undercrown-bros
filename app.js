@@ -326,7 +326,7 @@
   // Seite die Punkte bei jedem Öffnen frisch von Clash Royale und rechnet sie hier im Browser
   // mit derselben Logik aus wie das stündliche Update (scripts/compute.mjs). Klappt das nicht,
   // nimmt sie wie bisher die gespeicherte Datei data/state.json.
-  const LIVE_URL = '';
+  const LIVE_URL = 'https://undercrown-live.meinchart.workers.dev/';
   let compute = null;
   const getJson = (url) => fetch(url, { cache: 'no-store' }).then((r) => {
     if (!r.ok) throw new Error(url + ' ' + r.status);
