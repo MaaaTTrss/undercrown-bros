@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:48:56.933Z",
+  "updatedAt": "2026-12-31T18:14:16.261Z",
   "settings": {
     "minFame": 1500,
     "windowDays": 21,
@@ -39,19 +39,19 @@
       {
         "tag": "#88Y8LLY2",
         "name": "Ultimate Tower",
-        "fame": 11400,
+        "fame": 12100,
         "today": 0
       },
       {
         "tag": "#VCJPVL",
         "name": "Ace of Goblins",
-        "fame": 10400,
+        "fame": 11000,
         "today": 0
       },
       {
         "tag": "#QUPQYQVG",
         "name": "CLASH BRASIL",
-        "fame": 8550,
+        "fame": 9000,
         "today": 0
       }
     ]
