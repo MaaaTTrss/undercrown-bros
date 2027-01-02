@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T16:51:40.006Z",
+  "updatedAt": "2027-01-02T17:05:16.996Z",
   "settings": {
     "minFame": 1500,
     "windowDays": 21,
@@ -9,7 +9,7 @@
     "tag": "#C2C2V8C",
     "name": "UndercrownBros.",
     "description": "Wir sind kein normaler Clan sondern eine Bruderschaft.Wer im CW100% gibt wird Teil davon und geht mit uns den Weg nach ganz oben",
-    "clanScore": 138266,
+    "clanScore": 138270,
     "clanWarTrophies": 3850,
     "requiredTrophies": 10000,
     "donationsPerWeek": 7350,
@@ -21,31 +21,31 @@
     "periodType": "colosseum",
     "periodIndex": 26,
     "warDay": 3,
-    "fame": 77350,
+    "fame": 77550,
     "today": 0,
     "ranking": [
       {
         "tag": "#C2C2V8C",
         "name": "UndercrownBros.",
-        "fame": 77350,
+        "fame": 77550,
         "today": 0
       },
       {
         "tag": "#20JC80UJ",
         "name": "Neo_тащер",
-        "fame": 76650,
+        "fame": 77150,
         "today": 0
       },
       {
         "tag": "#VCJPVL",
         "name": "Ace of Goblins",
-        "fame": 64300,
+        "fame": 64400,
         "today": 0
       },
       {
         "tag": "#88Y8LLY2",
         "name": "Ultimate Tower",
-        "fame": 62400,
+        "fame": 62700,
         "today": 0
       },
       {
@@ -365,7 +365,7 @@
       "role": "member",
       "trophies": 14000,
       "expLevel": 0,
-      "lastSeen": "2027-01-02T16:45:25.000Z",
+      "lastSeen": "2027-01-02T17:02:44.000Z",
       "donations": 399,
       "status": "ok",
       "warnedUntil": null,
@@ -419,12 +419,71 @@
       }
     },
     {
+      "tag": "#20YVLV0",
+      "name": "E555",
+      "role": "member",
+      "trophies": 14000,
+      "expLevel": 0,
+      "lastSeen": "2027-01-02T17:02:36.000Z",
+      "donations": 62,
+      "status": "ok",
+      "warnedUntil": null,
+      "warnings": [],
+      "weeks": [
+        {
+          "fame": 2100,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2500,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2500,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 1600,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 1900,
+          "decksUsed": 12,
+          "ok": true
+        },
+        {
+          "fame": 2600,
+          "decksUsed": 16,
+          "ok": true
+        },
+        {
+          "fame": 2500,
+          "decksUsed": 15,
+          "ok": true
+        },
+        {
+          "fame": 1900,
+          "decksUsed": 12,
+          "ok": true
+        }
+      ],
+      "current": {
+        "fame": 900,
+        "decksUsed": 5,
+        "decksUsedToday": 1
+      }
+    },
+    {
       "tag": "#P2LY2PRV",
       "name": "MaaaTT",
       "role": "elder",
       "trophies": 14000,
       "expLevel": 0,
-      "lastSeen": "2027-01-02T16:44:15.000Z",
+      "lastSeen": "2027-01-02T16:52:09.000Z",
       "donations": 44,
       "status": "ok",
       "warnedUntil": null,
@@ -593,65 +652,6 @@
         "fame": 1900,
         "decksUsed": 11,
         "decksUsedToday": 4
-      }
-    },
-    {
-      "tag": "#20YVLV0",
-      "name": "E555",
-      "role": "member",
-      "trophies": 14000,
-      "expLevel": 0,
-      "lastSeen": "2027-01-02T16:36:09.000Z",
-      "donations": 62,
-      "status": "ok",
-      "warnedUntil": null,
-      "warnings": [],
-      "weeks": [
-        {
-          "fame": 2100,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2500,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2500,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 1600,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 1900,
-          "decksUsed": 12,
-          "ok": true
-        },
-        {
-          "fame": 2600,
-          "decksUsed": 16,
-          "ok": true
-        },
-        {
-          "fame": 2500,
-          "decksUsed": 15,
-          "ok": true
-        },
-        {
-          "fame": 1900,
-          "decksUsed": 12,
-          "ok": true
-        }
-      ],
-      "current": {
-        "fame": 900,
-        "decksUsed": 5,
-        "decksUsedToday": 1
       }
     },
     {
@@ -2194,7 +2194,7 @@
       "role": "member",
       "trophies": 13507,
       "expLevel": 0,
-      "lastSeen": "2027-01-02T11:41:52.000Z",
+      "lastSeen": "2027-01-02T16:59:34.000Z",
       "donations": 156,
       "status": "ok",
       "warnedUntil": null,
@@ -2843,7 +2843,7 @@
       "role": "member",
       "trophies": 10652,
       "expLevel": 0,
-      "lastSeen": "2027-01-02T11:41:33.000Z",
+      "lastSeen": "2027-01-02T16:55:16.000Z",
       "donations": 144,
       "status": "ok",
       "warnedUntil": null,
@@ -2887,9 +2887,9 @@
         }
       ],
       "current": {
-        "fame": 1450,
-        "decksUsed": 8,
-        "decksUsedToday": 0
+        "fame": 1650,
+        "decksUsed": 9,
+        "decksUsedToday": 1
       }
     },
     {
@@ -2955,9 +2955,9 @@
       "tag": "#UVRUU9R2U",
       "name": "MDMAaaTT",
       "role": "member",
-      "trophies": 4460,
+      "trophies": 4576,
       "expLevel": 0,
-      "lastSeen": "2027-01-02T14:39:06.000Z",
+      "lastSeen": "2027-01-02T16:52:37.000Z",
       "donations": 18,
       "status": "ok",
       "warnedUntil": null,
